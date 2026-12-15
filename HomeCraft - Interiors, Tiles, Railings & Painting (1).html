@@ -1,0 +1,1862 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HomeCraft | Interiors • Tiles • Railings • Painting | AKS Lifestyle & Services</title>
+  <meta name="description" content="HomeCraft by AKS Lifestyle & Services (An AKS EMPIRE Venture) — Complete Home Interiors, Tiles, Railings, and Painting solutions in Govindgarh, Rewa (M.P.)." />
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              DEFAULT: '#10273D',
+              dark: '#0A1A2A',
+              light: '#1A3A59'
+            },
+            gold: {
+              DEFAULT: '#D49A3A',
+              light: '#F7EBD5',
+              dark: '#B57F26'
+            },
+            terracotta: {
+              DEFAULT: '#B84A27',
+              light: '#F9E6E0'
+            },
+            teal: {
+              DEFAULT: '#168F85',
+              light: '#E3F5F3'
+            },
+            ivory: '#F8F6F1'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Subtle architectural grid background for hero section */
+    .bg-arch-grid {
+      background-size: 36px 36px;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    }
+
+    /* Slanted accent bar inspired by HomeCraft & Solvia flex banners */
+    .flex-accent-bar {
+      background: linear-gradient(90deg, #D49A3A 0%, #D49A3A 50%, #168F85 50%, #168F85 100%);
+    }
+
+    /* Custom range slider styling */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: #E2E8F0;
+      height: 8px;
+      border-radius: 9999px;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #10273D;
+      border: 3px solid #D49A3A;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    }
+  </style>
+</head>
+<body class="bg-ivory text-slate-800 antialiased overflow-x-hidden selection:bg-gold selection:text-navy">
+
+  <!-- Top Announcement & Instant Estimate Call Bar -->
+  <div class="w-full bg-navy-dark text-white text-xs border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <!-- Venture Attribution -->
+      <div class="flex items-center gap-1.5 min-w-0">
+        <span class="font-bold tracking-wide text-white truncate">AKS LIFESTYLE &amp; SERVICES</span>
+        <span class="text-white/30">|</span>
+        <span class="text-gold font-semibold truncate">An AKS EMPIRE Venture</span>
+      </div>
+
+      <!-- Highlighted Instant Estimate Phone CTA -->
+      <a href="tel:+917804872610" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/10 hover:bg-gold hover:text-navy text-white font-semibold transition shrink-0">
+        <span>📞</span>
+        <span data-i18n="top_instant_est">Instant Estimate:</span>
+        <span class="font-bold tracking-wide text-gold group-hover:text-navy">+91 7804872610</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-xs">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-18 flex items-center justify-between gap-2">
+      <!-- Brand Logo + Name -->
+      <a href="#top" class="flex items-center gap-2.5 min-w-0 shrink">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-ivory border border-slate-200 p-1.5 flex items-center justify-center shrink-0 shadow-2xs">
+          <!-- Custom HomeCraft SVG Emblem -->
+          <svg viewBox="0 0 120 110" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="HomeCraft Emblem">
+            <path d="M16 52L58 18V32" stroke="#1E323D" stroke-width="7" stroke-linecap="square"/>
+            <rect x="30" y="21" width="9" height="17" fill="#1E323D"/>
+            <path d="M62 12C66 28 78 36 92 43C104 49 108 63 98 78C101 64 96 54 83 48C69 42 59 31 62 12Z" fill="#B84A27"/>
+            <line x1="18" y1="58" x2="76" y2="58" stroke="#D49A3A" stroke-width="3.5"/>
+            <line x1="18" y1="65" x2="62" y2="65" stroke="#D49A3A" stroke-width="3"/>
+            <line x1="18" y1="71" x2="62" y2="71" stroke="#D49A3A" stroke-width="3"/>
+            <line x1="22" y1="58" x2="22" y2="75" stroke="#D49A3A" stroke-width="3.5"/>
+            <line x1="60" y1="58" x2="60" y2="92" stroke="#D49A3A" stroke-width="3.5"/>
+            <line x1="67" y1="58" x2="67" y2="92" stroke="#D49A3A" stroke-width="3"/>
+            <line x1="73" y1="58" x2="73" y2="92" stroke="#D49A3A" stroke-width="3"/>
+            <path d="M29 44V94" stroke="#1E323D" stroke-width="7"/>
+            <path d="M18 76H56V94H91V56" stroke="#1E323D" stroke-width="7"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="font-display font-extrabold text-lg sm:text-xl leading-none tracking-tight truncate">
+            <span class="text-navy">Home</span><span class="text-terracotta">Craft</span>
+          </div>
+          <div class="text-[9px] sm:text-[10px] font-bold tracking-wider text-teal uppercase mt-1 truncate">
+            INTERIORS • TILES • RAILINGS • PAINTING
+          </div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700">
+        <a href="#services" class="hover:text-navy transition" data-i18n="nav_services">Services</a>
+        <a href="#visualizer" class="hover:text-navy transition" data-i18n="nav_visualizer">Before/After &amp; Preview</a>
+        <a href="#estimator" class="hover:text-navy transition" data-i18n="nav_estimator">Cost Estimator</a>
+        <a href="#combo" class="hover:text-navy transition" data-i18n="nav_combo">Combo Deals</a>
+        <a href="#faq" class="hover:text-navy transition" data-i18n="nav_faq">FAQ</a>
+        <a href="#contact" class="hover:text-navy transition" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <!-- Right Controls: Language Toggle + CTA + Mobile Menu -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button
+          id="langToggleBtn"
+          type="button"
+          onclick="toggleLanguage()"
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-slate-300 bg-slate-50 hover:bg-slate-100 text-navy font-semibold text-xs sm:text-sm transition cursor-pointer"
+          aria-label="Switch Language"
+        >
+          <span class="text-teal font-bold text-xs">अ/A</span>
+          <span id="langLabel">हिंदी</span>
+        </button>
+
+        <a
+          href="#contact"
+          class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-navy hover:bg-navy-light text-white font-semibold text-xs sm:text-sm shadow-xs transition"
+          data-i18n="nav_book"
+        >
+          Book Site Visit
+        </a>
+
+        <!-- Mobile Hamburger Button -->
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          onclick="toggleMobileMenu()"
+          class="lg:hidden p-2 rounded-xl border border-slate-200 bg-white text-navy hover:bg-slate-50 transition"
+          aria-label="Toggle Menu"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Drawer -->
+    <div id="mobileMenuDrawer" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2.5 shadow-lg">
+      <a href="#services" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-xl font-semibold text-slate-700 hover:bg-ivory" data-i18n="nav_services">Services</a>
+      <a href="#visualizer" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-xl font-semibold text-slate-700 hover:bg-ivory" data-i18n="nav_visualizer">Before/After &amp; Preview</a>
+      <a href="#estimator" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-xl font-semibold text-slate-700 hover:bg-ivory" data-i18n="nav_estimator">Cost Estimator</a>
+      <a href="#combo" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-xl font-semibold text-slate-700 hover:bg-ivory" data-i18n="nav_combo">Combo Deals</a>
+      <a href="#faq" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-xl font-semibold text-slate-700 hover:bg-ivory" data-i18n="nav_faq">FAQ</a>
+      <a href="#contact" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-xl font-semibold text-slate-700 hover:bg-ivory" data-i18n="nav_contact">Contact</a>
+      <a href="#contact" onclick="closeMobileMenu()" class="block py-2.5 px-4 rounded-xl bg-navy text-white font-semibold text-center" data-i18n="nav_book">Book Site Visit</a>
+    </div>
+  </header>
+
+  <!-- Centered Brand Showcase Section (Matching Solvia Design Pattern) -->
+  <section id="top" class="bg-white border-b border-slate-200/80 py-8 sm:py-11 px-4">
+    <div class="max-w-3xl mx-auto flex flex-col items-center text-center">
+      <!-- Large Centered HomeCraft Emblem -->
+      <div class="w-24 h-24 sm:w-28 sm:h-28 mb-3 flex items-center justify-center">
+        <svg viewBox="0 0 120 110" class="w-full h-full drop-shadow-xs" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="HomeCraft Large Logo">
+          <path d="M16 52L58 18V32" stroke="#1E323D" stroke-width="7" stroke-linecap="square"/>
+          <rect x="30" y="21" width="9" height="17" fill="#1E323D"/>
+          <path d="M62 12C66 28 78 36 92 43C104 49 108 63 98 78C101 64 96 54 83 48C69 42 59 31 62 12Z" fill="#B84A27"/>
+          <line x1="18" y1="58" x2="76" y2="58" stroke="#D49A3A" stroke-width="3.5"/>
+          <line x1="18" y1="65" x2="62" y2="65" stroke="#D49A3A" stroke-width="3"/>
+          <line x1="18" y1="71" x2="62" y2="71" stroke="#D49A3A" stroke-width="3"/>
+          <line x1="22" y1="58" x2="22" y2="75" stroke="#D49A3A" stroke-width="3.5"/>
+          <line x1="60" y1="58" x2="60" y2="92" stroke="#D49A3A" stroke-width="3.5"/>
+          <line x1="67" y1="58" x2="67" y2="92" stroke="#D49A3A" stroke-width="3"/>
+          <line x1="73" y1="58" x2="73" y2="92" stroke="#D49A3A" stroke-width="3"/>
+          <path d="M29 44V94" stroke="#1E323D" stroke-width="7"/>
+          <path d="M18 76H56V94H91V56" stroke="#1E323D" stroke-width="7"/>
+        </svg>
+      </div>
+
+      <!-- Bold Wordmark -->
+      <h1 class="font-display font-extrabold text-3xl sm:text-4xl tracking-tight">
+        <span class="text-navy">Home</span><span class="text-terracotta">Craft</span>
+      </h1>
+
+      <!-- Teal Service Subtitle -->
+      <p class="mt-1.5 text-xs sm:text-sm font-bold tracking-[0.18em] text-teal uppercase">
+        INTERIORS • TILES • RAILINGS • PAINTING
+      </p>
+
+      <!-- Location Pill -->
+      <a
+        href="#contact"
+        class="mt-5 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-200 shadow-2xs hover:border-slate-300 text-slate-700 text-xs sm:text-sm font-semibold transition"
+      >
+        <span class="w-2.5 h-2.5 rounded-full bg-terracotta"></span>
+        <span>Govindgarh, Rewa (M.P.)</span>
+        <span class="text-teal font-bold">↗</span>
+      </a>
+
+      <!-- Status Pill + Share Pill Row -->
+      <div class="mt-3.5 flex flex-wrap items-center justify-center gap-3">
+        <!-- Dynamic Business Hours Status Pill (Closes 6:00 PM) -->
+        <div id="businessStatusPill" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-50 border border-emerald-300/80 text-emerald-900 text-xs sm:text-sm font-bold shadow-2xs">
+          <span id="businessStatusDot" class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+          <span id="businessStatusText" data-i18n="brand_hours">Open Now • Closes 6:00 PM</span>
+        </div>
+
+        <!-- Share HomeCraft Button -->
+        <button
+          type="button"
+          onclick="shareHomeCraft()"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-200 hover:bg-slate-50 text-navy text-xs sm:text-sm font-bold shadow-2xs transition cursor-pointer"
+        >
+          <svg class="w-4 h-4 text-teal" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+          </svg>
+          <span data-i18n="brand_share">Share HomeCraft</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Two-Tone Flex Accent Divider -->
+  <div class="h-1.5 w-full flex-accent-bar"></div>
+
+  <!-- Dark Navy Hero Banner Section -->
+  <section class="relative bg-navy bg-arch-grid text-white py-12 sm:py-16 lg:py-20 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <!-- Left Hero Content -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-gold text-xs sm:text-sm font-semibold">
+          <span>AKS LIFESTYLE &amp; SERVICES</span>
+          <span>•</span>
+          <span data-i18n="hero_badge">Complete Home Solutions</span>
+        </div>
+
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight" data-i18n="hero_title">
+          Complete Home Interiors, Tiles, Railings &amp; Painting
+        </h2>
+
+        <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed" data-i18n="hero_desc">
+          Transform your new house or renovate your existing home with precision craftsmanship. End-to-end execution across Govindgarh, Rewa (M.P.) and the Vindhya region — under one trusted roof.
+        </p>
+
+        <!-- Primary Action Buttons -->
+        <div class="flex flex-wrap items-center gap-3.5 pt-2">
+          <a
+            href="#estimator"
+            class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-gold hover:bg-gold-dark text-navy font-extrabold text-sm sm:text-base shadow-lg transition"
+          >
+            <span>🧮</span>
+            <span data-i18n="hero_btn_est">Get Instant Estimate</span>
+          </a>
+
+          <button
+            type="button"
+            onclick="openWhatsAppGeneral()"
+            class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-teal hover:bg-teal/90 text-white font-bold text-sm sm:text-base shadow-lg transition cursor-pointer"
+          >
+            <span>💬</span>
+            <span data-i18n="hero_btn_wa">WhatsApp Enquiry</span>
+          </button>
+        </div>
+
+        <!-- Core 4 Pillars Quick Strip -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4">
+          <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-terracotta/20 text-gold flex items-center justify-center font-bold text-lg">🛋️</div>
+            <div>
+              <div class="font-bold text-sm text-white" data-i18n="pillar_1">Interiors</div>
+              <div class="text-[11px] text-slate-400">Modular &amp; Ceiling</div>
+            </div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-gold/20 text-gold flex items-center justify-center font-bold text-lg">💠</div>
+            <div>
+              <div class="font-bold text-sm text-white" data-i18n="pillar_2">Tiles</div>
+              <div class="text-[11px] text-slate-400">Floor &amp; Wall Work</div>
+            </div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-teal/20 text-teal-200 flex items-center justify-center font-bold text-lg">🪜</div>
+            <div>
+              <div class="font-bold text-sm text-white" data-i18n="pillar_3">Railings</div>
+              <div class="text-[11px] text-slate-400">SS, Glass &amp; Iron</div>
+            </div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-terracotta/20 text-gold flex items-center justify-center font-bold text-lg">🎨</div>
+            <div>
+              <div class="font-bold text-sm text-white" data-i18n="pillar_4">Painting</div>
+              <div class="text-[11px] text-slate-400">Putty &amp; Texture</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Hero Feature Card -->
+      <div class="lg:col-span-5">
+        <div class="bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl border border-slate-100 relative overflow-hidden">
+          <div class="absolute top-0 left-0 right-0 h-2 flex-accent-bar"></div>
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="px-3 py-1 rounded-full bg-gold-light text-navy font-bold text-xs uppercase tracking-wider" data-i18n="card_tag">Free Site Inspection</span>
+            <span class="text-xs font-bold text-teal">Rewa &amp; Govindgarh</span>
+          </div>
+
+          <h3 class="font-display font-extrabold text-xl sm:text-2xl text-navy" data-i18n="card_title">
+            Why Homeowners Choose HomeCraft
+          </h3>
+          <p class="text-slate-600 text-sm mt-1.5" data-i18n="card_sub">
+            Transparent per-sq.ft rates, skilled craftsmen, and on-time project handover.
+          </p>
+
+          <ul class="mt-5 space-y-3.5 text-sm">
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-teal-light text-teal font-bold flex items-center justify-center shrink-0 mt-0.5">✓</span>
+              <div>
+                <span class="font-bold text-navy" data-i18n="usp_1_t">All 4 Core Trades Under One Roof:</span>
+                <span class="text-slate-600" data-i18n="usp_1_d"> No hassle of managing separate contractors for tiles, railings, interiors, and painting.</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-teal-light text-teal font-bold flex items-center justify-center shrink-0 mt-0.5">✓</span>
+              <div>
+                <span class="font-bold text-navy" data-i18n="usp_2_t">Branded Material Options:</span>
+                <span class="text-slate-600" data-i18n="usp_2_d"> Kajaria, Somany, Asian Paints, Jindal 304 SS, and marine-grade plywood.</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-teal-light text-teal font-bold flex items-center justify-center shrink-0 mt-0.5">✓</span>
+              <div>
+                <span class="font-bold text-navy" data-i18n="usp_3_t">Written Quotation &amp; Timeline:</span>
+                <span class="text-slate-600" data-i18n="usp_3_d"> Clear material + labour breakdown before work starts.</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="mt-6 pt-5 border-t border-slate-100 flex items-center justify-between gap-4">
+            <div>
+              <div class="text-xs text-slate-500 font-medium" data-i18n="card_call_lbl">Direct Helpline</div>
+              <a href="tel:+917804872610" class="font-display font-extrabold text-lg text-navy hover:text-terracotta transition">+91 7804872610</a>
+            </div>
+            <a href="#contact" class="px-4 py-2.5 rounded-xl bg-navy hover:bg-navy-light text-white font-bold text-xs sm:text-sm transition" data-i18n="card_btn">
+              Book Visit →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filterable Services Section -->
+  <section id="services" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="text-center max-w-3xl mx-auto">
+      <span class="inline-block px-3.5 py-1 rounded-full bg-teal-light text-teal font-bold text-xs uppercase tracking-wider" data-i18n="srv_badge">Our Craftsmanship</span>
+      <h2 class="mt-3 font-display font-extrabold text-2xl sm:text-4xl text-navy" data-i18n="srv_title">
+        Complete Home Craft &amp; Finishing Services
+      </h2>
+      <p class="mt-3 text-slate-600 text-sm sm:text-base" data-i18n="srv_sub">
+        Select a category below to explore our specialized residential and commercial services, or book directly on WhatsApp.
+      </p>
+    </div>
+
+    <!-- Category Filter Pills -->
+    <div id="filterBar" class="mt-8 flex flex-wrap items-center justify-center gap-2.5">
+      <button type="button" onclick="filterServices('all')" data-filter="all" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-navy text-white shadow-xs transition cursor-pointer" data-i18n="flt_all">All Services</button>
+      <button type="button" onclick="filterServices('interiors')" data-filter="interiors" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-navy transition cursor-pointer" data-i18n="flt_interiors">Home Interiors</button>
+      <button type="button" onclick="filterServices('tiles')" data-filter="tiles" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-navy transition cursor-pointer" data-i18n="flt_tiles">Tiles &amp; Granite</button>
+      <button type="button" onclick="filterServices('railings')" data-filter="railings" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-navy transition cursor-pointer" data-i18n="flt_railings">Railings &amp; Grills</button>
+      <button type="button" onclick="filterServices('painting')" data-filter="painting" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-navy transition cursor-pointer" data-i18n="flt_painting">Painting &amp; Putty</button>
+    </div>
+
+    <!-- Services Grid (Populated via JS) -->
+    <div id="servicesGrid" class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </section>
+
+  <!-- Interactive Before/After Slider & Finish Visualizer Section -->
+  <section id="visualizer" class="py-14 sm:py-20 bg-ivory border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+      <!-- Part A: Interactive Before & After Renovation Slider -->
+      <div>
+        <div class="text-center max-w-3xl mx-auto mb-8">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-terracotta-light text-terracotta font-bold text-xs uppercase tracking-wider" data-i18n="ba_badge">Real Transformations</span>
+          <h2 class="mt-3 font-display font-extrabold text-2xl sm:text-4xl text-navy" data-i18n="ba_title">
+            Slide to See Before &amp; After Finishing
+          </h2>
+          <p class="mt-2 text-slate-600 text-sm sm:text-base" data-i18n="ba_sub">
+            Drag the center handle left or right to compare bare brick/plaster walls with HomeCraft's complete interior, tile, railing, and painting finish.
+          </p>
+        </div>
+
+        <!-- Transformation Scene Switcher -->
+        <div class="flex flex-wrap justify-center gap-2 mb-6">
+          <button type="button" onclick="setBAScene('living')" data-ba-btn="living" class="ba-scene-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-navy text-white transition cursor-pointer" data-i18n="ba_tab1">Living Room &amp; Painting</button>
+          <button type="button" onclick="setBAScene('staircase')" data-ba-btn="staircase" class="ba-scene-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-navy transition cursor-pointer" data-i18n="ba_tab2">Staircase Tiles &amp; SS Railing</button>
+        </div>
+
+        <!-- Quick State Toggle Buttons for Mobile Tap Convenience -->
+        <div class="flex items-center justify-center gap-2 mb-4">
+          <button type="button" onclick="setBASliderPercent(92)" class="px-3.5 py-1.5 rounded-full bg-slate-800 text-white text-xs font-bold shadow-2xs hover:bg-slate-700 transition cursor-pointer" data-i18n="ba_btn_before">Show Before</button>
+          <span class="text-xs font-semibold text-slate-400">⇄ Slide or Tap</span>
+          <button type="button" onclick="setBASliderPercent(8)" class="px-3.5 py-1.5 rounded-full bg-teal text-white text-xs font-bold shadow-2xs hover:bg-teal/90 transition cursor-pointer" data-i18n="ba_btn_after">Show After</button>
+        </div>
+
+        <!-- Interactive Drag Container -->
+        <div id="baContainer" class="relative max-w-4xl mx-auto h-72 sm:h-96 rounded-3xl overflow-hidden shadow-xl border-4 border-white select-none touch-none cursor-ew-resize bg-slate-900">
+          <!-- AFTER Layer (Full Background with its own non-overlapping badge) -->
+          <div id="baAfterLayer" class="absolute inset-0 w-full h-full"></div>
+
+          <!-- BEFORE Layer (Clipped by Slider Percentage, badge stays inside clipped area so it never overlaps) -->
+          <div id="baBeforeLayer" class="absolute inset-0 w-full h-full" style="clip-path: inset(0 15% 0 0);"></div>
+
+          <!-- Vertical Divider & Circular Handle -->
+          <div id="baHandle" class="absolute top-0 bottom-0 z-20 w-1 bg-gold shadow-lg pointer-events-none" style="left: 85%;">
+            <div class="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-navy border-3 border-gold text-white shadow-xl flex items-center justify-center font-bold text-sm">
+              ⇄
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Part B: Paint Color & Railing Finish Live Visualizer -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-xs">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-5 space-y-5">
+            <span class="inline-block px-3 py-1 rounded-full bg-teal-light text-teal font-bold text-xs uppercase tracking-wider" data-i18n="vis_badge">Interactive Preview</span>
+            <h3 class="font-display font-extrabold text-xl sm:text-2xl text-navy" data-i18n="vis_title">
+              Test Wall Paint &amp; Railing Finishes
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-600" data-i18n="vis_sub">
+              Tap different paint shades and railing styles to preview how they look together in a modern home.
+            </p>
+
+            <!-- Wall Paint Swatches -->
+            <div>
+              <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2" data-i18n="vis_wall_lbl">1. Wall Paint Shade</div>
+              <div class="flex flex-wrap gap-2.5">
+                <button type="button" onclick="setWallColor('#F4EFE6', 'Royal Soft Ivory')" class="w-9 h-9 rounded-full border-2 border-navy shadow-xs cursor-pointer" style="background:#F4EFE6;" title="Royal Soft Ivory"></button>
+                <button type="button" onclick="setWallColor('#E6ECE8', 'Misty Sage Green')" class="w-9 h-9 rounded-full border-2 border-slate-300 shadow-xs cursor-pointer" style="background:#E6ECE8;" title="Misty Sage Green"></button>
+                <button type="button" onclick="setWallColor('#F3DFD6', 'Warm Terracotta Blush')" class="w-9 h-9 rounded-full border-2 border-slate-300 shadow-xs cursor-pointer" style="background:#F3DFD6;" title="Warm Terracotta Blush"></button>
+                <button type="button" onclick="setWallColor('#DCE6F1', 'Serene Sky Blue')" class="w-9 h-9 rounded-full border-2 border-slate-300 shadow-xs cursor-pointer" style="background:#DCE6F1;" title="Serene Sky Blue"></button>
+                <button type="button" onclick="setWallColor('#EFE6D5', 'Champagne Sand')" class="w-9 h-9 rounded-full border-2 border-slate-300 shadow-xs cursor-pointer" style="background:#EFE6D5;" title="Champagne Sand"></button>
+              </div>
+              <div class="mt-1.5 text-xs font-bold text-navy" id="selectedWallName">Selected: Royal Soft Ivory</div>
+            </div>
+
+            <!-- Railing Finish Selector -->
+            <div>
+              <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2" data-i18n="vis_rail_lbl">2. Balcony / Stair Railing Finish</div>
+              <div class="grid grid-cols-3 gap-2">
+                <button type="button" onclick="setRailingStyle('ss304')" data-rail-btn="ss304" class="rail-vis-btn py-2 px-2.5 rounded-xl border-2 border-navy bg-navy text-white text-xs font-bold cursor-pointer">SS 304 Steel</button>
+                <button type="button" onclick="setRailingStyle('glass')" data-rail-btn="glass" class="rail-vis-btn py-2 px-2.5 rounded-xl border-2 border-slate-200 bg-white text-slate-700 text-xs font-bold cursor-pointer">Toughened Glass</button>
+                <button type="button" onclick="setRailingStyle('blackms')" data-rail-btn="blackms" class="rail-vis-btn py-2 px-2.5 rounded-xl border-2 border-slate-200 bg-white text-slate-700 text-xs font-bold cursor-pointer">Matte Black MS</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Live Room Preview Canvas -->
+          <div class="lg:col-span-7">
+            <div id="roomPreviewBox" class="relative h-64 sm:h-72 rounded-3xl border border-slate-200 overflow-hidden transition-colors duration-300 flex flex-col justify-between p-6" style="background-color: #F4EFE6;">
+              <!-- Ceiling & Pendant Light -->
+              <div class="flex justify-between items-start">
+                <span class="px-3 py-1 rounded-full bg-white/85 text-navy text-xs font-bold shadow-2xs" id="previewBadgeText">Royal Soft Ivory + SS 304 Steel</span>
+                <div class="flex flex-col items-center">
+                  <div class="w-0.5 h-6 bg-slate-700"></div>
+                  <div class="w-10 h-5 rounded-t-full bg-gold border border-navy/20 shadow-sm"></div>
+                </div>
+              </div>
+
+              <!-- Decorative Wall Frame -->
+              <div class="mx-auto w-36 h-20 rounded-xl bg-white/90 border-4 border-navy/80 shadow-sm flex items-center justify-center">
+                <div class="w-10 h-10 rounded-full bg-terracotta/20 flex items-center justify-center text-terracotta font-extrabold text-xs">HC</div>
+              </div>
+
+              <!-- Dynamic Railing & Vitrified Tile Floor Strip -->
+              <div class="relative pt-3">
+                <div id="previewRailingGraphic" class="h-12 w-full border-t-4 border-slate-400 flex justify-around items-stretch bg-gradient-to-b from-slate-200/40 to-transparent">
+                  <div class="w-1.5 bg-slate-400"></div>
+                  <div class="w-1.5 bg-slate-400"></div>
+                  <div class="w-1.5 bg-slate-400"></div>
+                  <div class="w-1.5 bg-slate-400"></div>
+                  <div class="w-1.5 bg-slate-400"></div>
+                </div>
+                <div class="h-5 -mx-6 -mb-6 bg-slate-200 border-t border-slate-300 grid grid-cols-6 divide-x divide-slate-300">
+                  <div></div><div></div><div></div><div></div><div></div><div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Cost & Area Estimator Section -->
+  <section id="estimator" class="py-14 sm:py-20 bg-white border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-gold-light text-navy font-bold text-xs uppercase tracking-wider" data-i18n="est_badge">Instant Budget Calculator</span>
+        <h2 class="mt-3 font-display font-extrabold text-2xl sm:text-4xl text-navy" data-i18n="est_title">
+          Estimate Your Home Work Cost in Seconds
+        </h2>
+        <p class="mt-2 text-slate-600 text-sm sm:text-base" data-i18n="est_sub">
+          Choose your service type, approximate area, and finish tier to see an instant ballpark estimate.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Left Controls -->
+        <div class="lg:col-span-7 bg-ivory rounded-3xl p-6 sm:p-8 border border-slate-200/90 space-y-6">
+          <!-- Step 1: Select Service -->
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2.5" data-i18n="est_step1">1. Select Service Category</label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" id="estServiceBtns">
+              <button type="button" onclick="selectEstService('interiors')" data-est-srv="interiors" class="est-srv-btn p-3 rounded-2xl border-2 border-navy bg-navy text-white font-bold text-xs sm:text-sm text-center transition cursor-pointer">
+                🛋️ <span data-i18n="pillar_1">Interiors</span>
+              </button>
+              <button type="button" onclick="selectEstService('tiles')" data-est-srv="tiles" class="est-srv-btn p-3 rounded-2xl border-2 border-slate-200 bg-white text-slate-700 font-bold text-xs sm:text-sm text-center hover:border-navy transition cursor-pointer">
+                💠 <span data-i18n="pillar_2">Tiles</span>
+              </button>
+              <button type="button" onclick="selectEstService('railings')" data-est-srv="railings" class="est-srv-btn p-3 rounded-2xl border-2 border-slate-200 bg-white text-slate-700 font-bold text-xs sm:text-sm text-center hover:border-navy transition cursor-pointer">
+                🪜 <span data-i18n="pillar_3">Railings</span>
+              </button>
+              <button type="button" onclick="selectEstService('painting')" data-est-srv="painting" class="est-srv-btn p-3 rounded-2xl border-2 border-slate-200 bg-white text-slate-700 font-bold text-xs sm:text-sm text-center hover:border-navy transition cursor-pointer">
+                🎨 <span data-i18n="pillar_4">Painting</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 2: Area / Running Feet Slider -->
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="areaRange" class="text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="est_step2">2. Approximate Area / Length</label>
+              <span class="px-3 py-1 rounded-xl bg-white border border-slate-200 font-display font-extrabold text-navy text-sm sm:text-base">
+                <span id="areaValDisplay">450</span> <span id="areaUnitDisplay">sq.ft</span>
+              </span>
+            </div>
+            <input id="areaRange" type="range" min="50" max="3000" step="10" value="450" oninput="updateEstimatorUI()" class="w-full" />
+            <div class="flex justify-between text-[11px] text-slate-400 font-medium mt-1">
+              <span>50</span>
+              <span>1,500</span>
+              <span>3,000</span>
+            </div>
+          </div>
+
+          <!-- Step 3: Material + Finish Tier -->
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2.5" data-i18n="est_step3">3. Quality &amp; Material Package</label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="estTierBtns">
+              <button type="button" onclick="selectEstTier('standard')" data-est-tier="standard" class="est-tier-btn p-3.5 rounded-2xl border-2 border-slate-200 bg-white text-left transition cursor-pointer">
+                <div class="font-bold text-sm text-navy" data-i18n="tier_std">Standard</div>
+                <div class="text-xs text-slate-500 mt-0.5" data-i18n="tier_std_d">Budget &amp; durable finish</div>
+              </button>
+              <button type="button" onclick="selectEstTier('premium')" data-est-tier="premium" class="est-tier-btn p-3.5 rounded-2xl border-2 border-gold bg-gold-light/60 text-left transition cursor-pointer">
+                <div class="font-bold text-sm text-navy" data-i18n="tier_prm">Premium (Popular)</div>
+                <div class="text-xs text-slate-600 mt-0.5" data-i18n="tier_prm_d">Branded material + warranty</div>
+              </button>
+              <button type="button" onclick="selectEstTier('luxury')" data-est-tier="luxury" class="est-tier-btn p-3.5 rounded-2xl border-2 border-slate-200 bg-white text-left transition cursor-pointer">
+                <div class="font-bold text-sm text-navy" data-i18n="tier_lux">Luxury Designer</div>
+                <div class="text-xs text-slate-500 mt-0.5" data-i18n="tier_lux_d">Custom architectural finish</div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Estimate Result Card -->
+        <div class="lg:col-span-5 bg-navy text-white rounded-3xl p-6 sm:p-8 flex flex-col justify-between shadow-xl relative overflow-hidden">
+          <div class="absolute top-0 left-0 right-0 h-2 flex-accent-bar"></div>
+          <div>
+            <div class="text-xs font-bold uppercase tracking-widest text-gold" data-i18n="est_res_lbl">Estimated Project Budget</div>
+            <div id="estPriceRange" class="mt-3 font-display font-extrabold text-3xl sm:text-4xl text-white">
+              ₹1,44,000 – ₹1,71,000
+            </div>
+            <p class="mt-2 text-xs sm:text-sm text-slate-300" id="estBreakdownText">
+              Includes branded material &amp; skilled installation for 450 sq.ft (Premium Tier).
+            </p>
+
+            <div class="mt-6 p-4 rounded-2xl bg-white/5 border border-white/10 space-y-2 text-xs text-slate-300">
+              <div class="flex justify-between">
+                <span data-i18n="est_inc_1">• Free On-Site Measurement</span>
+                <span class="text-teal-300 font-bold">FREE</span>
+              </div>
+              <div class="flex justify-between">
+                <span data-i18n="est_inc_2">• Material + Skilled Labour</span>
+                <span class="text-gold font-bold">Included</span>
+              </div>
+              <div class="flex justify-between">
+                <span data-i18n="est_inc_3">• Exact Quote After Visit</span>
+                <span class="text-white font-bold">100% Transparent</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-7 space-y-3">
+            <button
+              type="button"
+              onclick="sendEstimateToWhatsApp()"
+              class="w-full py-3.5 px-5 rounded-2xl bg-gold hover:bg-gold-dark text-navy font-extrabold text-sm sm:text-base shadow-lg transition flex items-center justify-center gap-2 cursor-pointer"
+            >
+              <span>📲</span>
+              <span data-i18n="est_wa_btn">Send This Estimate on WhatsApp</span>
+            </button>
+            <p class="text-[11px] text-center text-slate-400" data-i18n="est_note">
+              *Final quotation depends on exact site measurement and material selection.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Multi-Service Combo Package Builder Section -->
+  <section id="combo" class="py-14 sm:py-20 bg-navy bg-arch-grid text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-gold/20 border border-gold/40 text-gold font-bold text-xs uppercase tracking-wider" data-i18n="cmb_badge">Bundle &amp; Save More</span>
+        <h2 class="mt-3 font-display font-extrabold text-2xl sm:text-4xl text-white" data-i18n="cmb_title">
+          Build Your Home Combo Package (Save up to 15%)
+        </h2>
+        <p class="mt-2 text-slate-300 text-sm sm:text-base" data-i18n="cmb_sub">
+          Combine 2 or more services for your new home or renovation project to unlock special turnkey discounts.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <!-- Checkboxes -->
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <label class="combo-card flex items-start gap-3.5 p-5 rounded-3xl bg-white/10 border-2 border-gold cursor-pointer transition">
+            <input type="checkbox" value="Home Interiors" checked onchange="updateComboBuilder()" class="combo-chk mt-1 w-5 h-5 accent-gold rounded" />
+            <div>
+              <div class="font-display font-bold text-base text-white">🛋️ <span data-i18n="pillar_1">Interiors</span></div>
+              <div class="text-xs text-slate-300 mt-1">Modular Kitchen, Wardrobes, False Ceiling</div>
+            </div>
+          </label>
+
+          <label class="combo-card flex items-start gap-3.5 p-5 rounded-3xl bg-white/10 border-2 border-gold cursor-pointer transition">
+            <input type="checkbox" value="Floor & Wall Tiles" checked onchange="updateComboBuilder()" class="combo-chk mt-1 w-5 h-5 accent-gold rounded" />
+            <div>
+              <div class="font-display font-bold text-base text-white">💠 <span data-i18n="pillar_2">Tiles</span></div>
+              <div class="text-xs text-slate-300 mt-1">Vitrified Flooring, Bathroom &amp; Granite</div>
+            </div>
+          </label>
+
+          <label class="combo-card flex items-start gap-3.5 p-5 rounded-3xl bg-white/5 border-2 border-white/15 hover:border-white/40 cursor-pointer transition">
+            <input type="checkbox" value="SS / Glass Railings" onchange="updateComboBuilder()" class="combo-chk mt-1 w-5 h-5 accent-gold rounded" />
+            <div>
+              <div class="font-display font-bold text-base text-white">🪜 <span data-i18n="pillar_3">Railings</span></div>
+              <div class="text-xs text-slate-300 mt-1">SS 304 Balcony, Staircase &amp; Main Gates</div>
+            </div>
+          </label>
+
+          <label class="combo-card flex items-start gap-3.5 p-5 rounded-3xl bg-white/5 border-2 border-white/15 hover:border-white/40 cursor-pointer transition">
+            <input type="checkbox" value="Full Home Painting" onchange="updateComboBuilder()" class="combo-chk mt-1 w-5 h-5 accent-gold rounded" />
+            <div>
+              <div class="font-display font-bold text-base text-white">🎨 <span data-i18n="pillar_4">Painting</span></div>
+              <div class="text-xs text-slate-300 mt-1">2-Coat Putty, Royal Emulsion &amp; Exterior</div>
+            </div>
+          </label>
+        </div>
+
+        <!-- Discount Summary Card -->
+        <div class="lg:col-span-5 bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="cmb_unlocked">Unlocked Combo Benefit</span>
+            <span id="comboDiscountBadge" class="px-3.5 py-1 rounded-full bg-teal text-white font-extrabold text-xs sm:text-sm">8% Combo Discount</span>
+          </div>
+          <h3 id="comboTitleResult" class="mt-3 font-display font-extrabold text-xl sm:text-2xl text-navy">
+            2 Services Selected
+          </h3>
+          <p id="comboDescResult" class="mt-2 text-xs sm:text-sm text-slate-600">
+            Includes free 3D layout consultation + 8% discount on total labour &amp; supervision charges.
+          </p>
+
+          <button
+            type="button"
+            onclick="claimComboOnWhatsApp()"
+            class="mt-6 w-full py-3.5 px-5 rounded-2xl bg-navy hover:bg-navy-light text-white font-extrabold text-sm sm:text-base shadow-md transition flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span>🎁</span>
+            <span data-i18n="cmb_btn">Claim Combo Offer on WhatsApp</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-Step Execution Process -->
+  <section id="process" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <span class="inline-block px-3.5 py-1 rounded-full bg-terracotta-light text-terracotta font-bold text-xs uppercase tracking-wider" data-i18n="prc_badge">Simple &amp; Transparent</span>
+      <h2 class="mt-3 font-display font-extrabold text-2xl sm:text-4xl text-navy" data-i18n="prc_title">
+        How HomeCraft Executes Your Project
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-2xs">
+        <div class="w-11 h-11 rounded-2xl bg-navy text-gold font-display font-extrabold text-lg flex items-center justify-center mb-4">01</div>
+        <h3 class="font-display font-bold text-lg text-navy" data-i18n="prc_1_t">Free Site Visit</h3>
+        <p class="mt-2 text-sm text-slate-600" data-i18n="prc_1_d">Our team visits your site in Govindgarh or Rewa for accurate measurements and layout discussion.</p>
+      </div>
+      <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-2xs">
+        <div class="w-11 h-11 rounded-2xl bg-navy text-gold font-display font-extrabold text-lg flex items-center justify-center mb-4">02</div>
+        <h3 class="font-display font-bold text-lg text-navy" data-i18n="prc_2_t">Design &amp; Quote</h3>
+        <p class="mt-2 text-sm text-slate-600" data-i18n="prc_2_d">Choose tile shades, railing patterns, paint colors, and receive a clear itemized quotation.</p>
+      </div>
+      <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-2xs">
+        <div class="w-11 h-11 rounded-2xl bg-navy text-gold font-display font-extrabold text-lg flex items-center justify-center mb-4">03</div>
+        <h3 class="font-display font-bold text-lg text-navy" data-i18n="prc_3_t">Supervised Work</h3>
+        <p class="mt-2 text-sm text-slate-600" data-i18n="prc_3_d">Dedicated karigars complete interiors, tiling, railing fitting, and painting with quality checks.</p>
+      </div>
+      <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-2xs">
+        <div class="w-11 h-11 rounded-2xl bg-teal text-white font-display font-extrabold text-lg flex items-center justify-center mb-4">04</div>
+        <h3 class="font-display font-bold text-lg text-navy" data-i18n="prc_4_t">Clean Handover</h3>
+        <p class="mt-2 text-sm text-slate-600" data-i18n="prc_4_d">On-time project completion with final walkthrough and service warranty support.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Local Trust & FAQ Section -->
+  <section id="faq" class="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+    <div class="text-center mb-10">
+      <span class="inline-block px-3.5 py-1 rounded-full bg-teal-light text-teal font-bold text-xs uppercase tracking-wider" data-i18n="faq_badge">Common Questions</span>
+      <h2 class="mt-3 font-display font-extrabold text-2xl sm:text-3xl text-navy" data-i18n="faq_title">
+        Frequently Asked Questions
+      </h2>
+    </div>
+
+    <div class="space-y-3.5" id="faqAccordion">
+      <div class="bg-white rounded-2xl border border-slate-200/90 overflow-hidden">
+        <button type="button" onclick="toggleFaq(0)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-navy cursor-pointer">
+          <span data-i18n="faq_q1">Do you work with both Material + Labour and Labour-only contracts?</span>
+          <span class="faq-icon text-teal font-extrabold text-lg">+</span>
+        </button>
+        <div class="faq-ans hidden px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="faq_a1">
+          Yes! You can choose our complete turnkey package (branded material + skilled installation) or hire our expert craftsmen on a per-sq.ft labour rate if you have already purchased tiles, paint, or plywood.
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200/90 overflow-hidden">
+        <button type="button" onclick="toggleFaq(1)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-navy cursor-pointer">
+          <span data-i18n="faq_q2">Which areas around Govindgarh and Rewa do you cover?</span>
+          <span class="faq-icon text-teal font-extrabold text-lg">+</span>
+        </button>
+        <div class="faq-ans hidden px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="faq_a2">
+          We cover Govindgarh, Rewa city, Mukundpur, Bela, Rampur Baghelan, Gurh, and nearby areas across Rewa and Satna districts with free doorstep site measurement.
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200/90 overflow-hidden">
+        <button type="button" onclick="toggleFaq(2)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-navy cursor-pointer">
+          <span data-i18n="faq_q3">Is there any warranty on SS Railings, Modular Interiors, and Painting?</span>
+          <span class="faq-icon text-teal font-extrabold text-lg">+</span>
+        </button>
+        <div class="faq-ans hidden px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="faq_a3">
+          Yes. We use genuine Jindal 304 grade stainless steel (rust-free guarantee), branded Asian Paints/Berger emulsions with manufacturer warranty, and termite-resistant marine plywood for interiors.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Quick Site Visit Booking Section -->
+  <section id="contact" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <!-- Left Contact Details Card -->
+      <div class="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-xs flex flex-col justify-between">
+        <div>
+          <span class="inline-block px-3.5 py-1 rounded-full bg-teal-light text-teal font-bold text-xs uppercase tracking-wider" data-i18n="cnt_badge">Get In Touch</span>
+          <h2 class="mt-3 font-display font-extrabold text-2xl sm:text-3xl text-navy" data-i18n="cnt_title">
+            Book a Free Site Visit Today
+          </h2>
+          <p class="mt-2 text-sm text-slate-600" data-i18n="cnt_sub">
+            Visit our office in Govindgarh or call/WhatsApp our team for doorstep inspection across Rewa district.
+          </p>
+
+          <div class="mt-6 space-y-4">
+            <!-- Address -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-terracotta-light text-terracotta flex items-center justify-center shrink-0 font-bold">📍</div>
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-slate-400" data-i18n="cnt_addr_lbl">Office &amp; Service Area</div>
+                <div class="font-bold text-navy text-sm sm:text-base mt-0.5">Govindgarh, Rewa (M.P.)</div>
+                <div class="text-xs text-slate-500">AKS LIFESTYLE &amp; SERVICES</div>
+                <a href="https://maps.google.com/?q=Govindgarh,Rewa,Madhya+Pradesh" target="_blank" rel="noopener noreferrer" class="mt-1 inline-flex items-center gap-1 text-xs font-bold text-teal hover:underline">
+                  <span data-i18n="cnt_map_btn">Open in Google Maps</span> ↗
+                </a>
+              </div>
+            </div>
+
+            <!-- Phone & Hours -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-teal-light text-teal flex items-center justify-center shrink-0 font-bold">📞</div>
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-slate-400" data-i18n="cnt_phone_lbl">Call / WhatsApp Helpline</div>
+                <a href="tel:+917804872610" class="font-display font-extrabold text-navy hover:text-gold text-base sm:text-lg mt-0.5 inline-block transition">+91 7804872610</a>
+                <div class="text-xs text-slate-500 mt-0.5" data-i18n="cnt_hours_lbl">Mon – Sun: 9:00 AM – 6:00 PM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-slate-100">
+          <button
+            type="button"
+            onclick="openWhatsAppGeneral()"
+            class="w-full py-3.5 px-5 rounded-2xl bg-teal hover:bg-teal/90 text-white font-bold text-sm sm:text-base transition flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span>💬</span>
+            <span data-i18n="cnt_wa_btn">Chat Directly on WhatsApp</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Quote Request Form -->
+      <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-xs">
+        <h3 class="font-display font-extrabold text-xl sm:text-2xl text-navy" data-i18n="form_heading">
+          Request Free Quote &amp; Site Visit
+        </h3>
+        <p class="text-xs sm:text-sm text-slate-500 mt-1" data-i18n="form_sub">
+          Fill out your details below and your enquiry will open directly in WhatsApp for instant response.
+        </p>
+
+        <form id="quoteForm" onsubmit="submitQuoteForm(event)" class="mt-6 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="custName" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="form_name">Your Full Name *</label>
+              <input id="custName" type="text" required placeholder="e.g., Rajesh Sharma" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-navy focus:outline-none text-sm" />
+            </div>
+            <div>
+              <label for="custPhone" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="form_phone">Mobile / WhatsApp Number *</label>
+              <input id="custPhone" type="tel" required placeholder="e.g., 9876543210" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-navy focus:outline-none text-sm" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="custService" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="form_srv">Service Required *</label>
+              <select id="custService" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-navy focus:outline-none text-sm bg-white">
+                <option value="Complete Home Renovation (All Services)">Complete Home Renovation (All Services)</option>
+                <option value="Home Interiors & Modular Kitchen">Home Interiors &amp; Modular Kitchen</option>
+                <option value="Floor & Wall Tiles / Granite Work">Floor &amp; Wall Tiles / Granite Work</option>
+                <option value="SS / Glass / Iron Railings & Grills">SS / Glass / Iron Railings &amp; Grills</option>
+                <option value="Interior & Exterior Painting / Putty">Interior &amp; Exterior Painting / Putty</option>
+              </select>
+            </div>
+            <div>
+              <label for="custLocation" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="form_loc">Site Location / Village / Colony *</label>
+              <input id="custLocation" type="text" required placeholder="e.g., Govindgarh / Rewa" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-navy focus:outline-none text-sm" />
+            </div>
+          </div>
+
+          <div>
+            <label for="custNotes" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="form_notes">Project Details (Area, Rooms, Requirement)</label>
+            <textarea id="custNotes" rows="3" placeholder="e.g., 2BHK new house tiles, balcony railing, and full painting..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-navy focus:outline-none text-sm"></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full py-3.5 px-6 rounded-2xl bg-navy hover:bg-navy-light text-white font-extrabold text-sm sm:text-base shadow-md transition cursor-pointer"
+            data-i18n="form_submit"
+          >
+            Send Enquiry on WhatsApp →
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rich Multi-Column Footer (Matching Solvia Design Pattern) -->
+  <footer class="bg-navy-dark text-white border-t-4 border-gold">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        
+        <!-- Column 1: Brand Identity & About -->
+        <div class="space-y-3">
+          <div class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight text-white">
+            HOMECRAFT
+          </div>
+          <div class="text-[11px] sm:text-xs font-bold tracking-wider text-teal uppercase whitespace-nowrap">
+            HOMECRAFT - A UNIT OF AKS LIFESTYLE &amp; SERVICES
+          </div>
+          <p class="text-slate-300 text-sm leading-relaxed pt-1" data-i18n="ftr_about">
+            AKS LIFESTYLE &amp; SERVICES | An AKS EMPIRE Venture. Your trusted one-stop destination in Govindgarh, Rewa (M.P.) for Home Interiors, Floor &amp; Wall Tiles, Railings, and Painting solutions.
+          </p>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div>
+          <h4 class="font-display font-bold text-xs tracking-[0.15em] text-gold uppercase mb-4" data-i18n="ftr_links_hdr">
+            QUICK LINKS
+          </h4>
+          <ul class="space-y-3 text-sm text-slate-200">
+            <li><a href="#services" class="hover:text-gold transition" data-i18n="nav_services">Services</a></li>
+            <li><a href="#estimator" class="hover:text-gold transition" data-i18n="nav_estimator">Cost Estimator</a></li>
+            <li><a href="#process" class="hover:text-gold transition" data-i18n="nav_process">How It Works</a></li>
+            <li><a href="#contact" class="hover:text-gold transition" data-i18n="nav_book">Book Site Visit</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Our Units (With Brand Names) -->
+        <div>
+          <h4 class="font-display font-bold text-xs tracking-[0.15em] text-gold uppercase mb-4" data-i18n="ftr_units_hdr">
+            OUR UNITS
+          </h4>
+          <ul class="space-y-3 text-sm text-slate-200">
+            <li>
+              <a href="https://aksempires.github.io/Solvia/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-2 hover:text-gold transition">
+                <span>AKS ENTERPRISES</span>
+                <span class="text-xs font-semibold text-teal">• Solvia</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://aksempires.github.io/Kreon/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-2 hover:text-gold transition">
+                <span>AKS TECHNOLOGY</span>
+                <span class="text-xs font-semibold text-teal">• Kreon</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://aksempires.github.io/Artham/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-2 hover:text-gold transition">
+                <span>AKS FINANCIAL SERVICES</span>
+                <span class="text-xs font-semibold text-teal">• Artham</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://aksempires.github.io/Safar/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-2 hover:text-gold transition">
+                <span>AKS LIFESTYLE &amp; SERVICES</span>
+                <span class="text-xs font-semibold text-teal">• Safar</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Reach Our Center -->
+        <div>
+          <h4 class="font-display font-bold text-xs tracking-[0.15em] text-gold uppercase mb-4" data-i18n="ftr_reach_hdr">
+            REACH OUR CENTER
+          </h4>
+          <div class="space-y-3.5 text-sm">
+            <div class="text-slate-200">Govindgarh, Rewa (M.P.)</div>
+            <div>
+              <a href="tel:+917804872610" class="inline-flex items-center gap-2 font-bold text-white hover:text-gold transition">
+                <span>📞</span>
+                <span data-i18n="ftr_call">Enquiry &amp; Booking: +91 78048 72610</span>
+              </a>
+            </div>
+            <div>
+              <button type="button" onclick="openWhatsAppGeneral()" class="inline-flex items-center gap-2 font-bold text-teal hover:text-teal-300 transition cursor-pointer">
+                <span>💬</span>
+                <span data-i18n="ftr_help">Help &amp; Support</span>
+              </button>
+            </div>
+            <div>
+              <a href="https://aksempires.com" target="_blank" rel="noopener noreferrer" class="text-teal hover:text-teal-300 font-semibold transition">
+                aksempires.com
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+        <div>© 2026 HomeCraft — AKS LIFESTYLE &amp; SERVICES | An AKS EMPIRE Venture</div>
+        <div>Govindgarh, Rewa (M.P.)</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <button
+    type="button"
+    onclick="openWhatsAppGeneral()"
+    aria-label="Chat on WhatsApp"
+    class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-teal hover:bg-teal/90 text-white shadow-2xl flex items-center justify-center transition transform hover:scale-105 cursor-pointer"
+  >
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+  </button>
+
+  <!-- Toast Notification Banner (No alert() used) -->
+  <div id="toastBanner" class="fixed bottom-22 left-1/2 -translate-x-1/2 z-50 hidden px-5 py-3 rounded-2xl bg-navy text-white text-xs sm:text-sm font-bold shadow-xl border border-gold/40">
+    Link copied to clipboard!
+  </div>
+
+  <script>
+    // Global State
+    let currentLang = 'en';
+    let currentFilter = 'all';
+    let estState = {
+      service: 'interiors',
+      area: 450,
+      tier: 'premium'
+    };
+
+    const WHATSAPP_NUMBER = '917804872610';
+
+    // Service Catalog Data (Bilingual EN / HI)
+    const servicesData = [
+      {
+        id: 'modular-interiors',
+        category: 'interiors',
+        icon: '🛋️',
+        tagEn: 'Interiors',
+        tagHi: 'इंटीरियर',
+        titleEn: 'Modular Kitchen & Wardrobes',
+        titleHi: 'मॉड्यूलर किचन और अलमारी',
+        descEn: 'Custom marine-plywood kitchens, soft-close channels, sliding wardrobes, and TV units tailored to your space.',
+        descHi: 'आपके घर के अनुसार मरीन-प्लाईवुड मॉड्यूलर किचन, सॉफ्ट-क्लोज ड्रॉअर, स्लाइडिंग वार्डरोब और टीवी यूनिट।',
+        rateEn: 'Starts ₹1,150 / sq.ft',
+        rateHi: 'शुरुआत ₹1,150 / वर्ग फुट'
+      },
+      {
+        id: 'false-ceiling',
+        category: 'interiors',
+        icon: '✨',
+        tagEn: 'Interiors',
+        tagHi: 'इंटीरियर',
+        titleEn: 'POP & Gypsum False Ceiling',
+        titleHi: 'POP और जिप्सम फॉल सीलिंग',
+        descEn: 'Modern cove lighting ceilings, PVC wall panels, and decorative living room partitions with clean finishing.',
+        descHi: 'आधुनिक कोव लाइटिंग सीलिंग, PVC वॉल पैनल और लिविंग रूम पार्टीशन की बेहतरीन फिनिशिंग।',
+        rateEn: 'Starts ₹85 / sq.ft',
+        rateHi: 'शुरुआत ₹85 / वर्ग फुट'
+      },
+      {
+        id: 'floor-wall-tiles',
+        category: 'tiles',
+        icon: '💠',
+        tagEn: 'Tiles & Granite',
+        tagHi: 'टाइल्स और ग्रेनाइट',
+        titleEn: 'Vitrified Floor & Wall Tiling',
+        titleHi: 'फ्लोर और वॉल टाइल्स फिटिंग',
+        descEn: 'Zero-joint vitrified flooring, bathroom anti-skid tiles, kitchen dado tiles, and elevation cladding.',
+        descHi: 'जीरो-जॉइंट विट्रिफाइड फ्लोरिंग, बाथरूम एंटी-स्किड टाइल्स, किचन टाइल्स और फ्रंट एलिवेशन टाइलिंग।',
+        rateEn: 'Labour + Material Available',
+        rateHi: 'लेबर + मटेरियल उपलब्ध'
+      },
+      {
+        id: 'granite-staircase',
+        category: 'tiles',
+        icon: '🏛️',
+        tagEn: 'Tiles & Granite',
+        tagHi: 'टाइल्स और ग्रेनाइट',
+        titleEn: 'Granite Molding & Kitchen Tops',
+        titleHi: 'ग्रेनाइट मोल्डिंग और किचन प्लेटफॉर्म',
+        descEn: 'Precision granite staircase risers, double-molded kitchen countertops, and window frame stone work.',
+        descHi: 'सीढ़ियों के लिए ग्रेनाइट फिटिंग, डबल-मोल्डिंग किचन टॉप और खिड़की चौखट पत्थर का काम।',
+        rateEn: 'Custom Quote',
+        rateHi: 'कस्टम कोटेशन'
+      },
+      {
+        id: 'ss-glass-railings',
+        category: 'railings',
+        icon: '🪜',
+        tagEn: 'Railings',
+        tagHi: 'रेलिंग',
+        titleEn: 'SS 304 & Toughened Glass Railings',
+        titleHi: 'स्टील (SS 304) और ग्लास रेलिंग',
+        descEn: 'Rust-proof Jindal 304 stainless steel balcony and staircase railings with toughened glass options.',
+        descHi: 'जंग-रोधी जिंदल 304 स्टेनलेस स्टील और टफन्ड ग्लास बालकनी व सीढ़ी रेलिंग फिटिंग।',
+        rateEn: 'Starts ₹450 / r.ft',
+        rateHi: 'शुरुआत ₹450 / रनिंग फुट'
+      },
+      {
+        id: 'ms-gates-grills',
+        category: 'railings',
+        icon: '🛡️',
+        tagEn: 'Railings & Grills',
+        tagHi: 'रेलिंग और ग्रिल',
+        titleEn: 'Designer Main Gates & Window Grills',
+        titleHi: 'डिज़ाइनर मेन गेट और विंडो ग्रिल',
+        descEn: 'Heavy-duty MS safety grills, CNC laser-cut gates, and terrace pergola fabrication with anti-rust primer.',
+        descHi: 'मजबूत लोहे की सेफ्टी ग्रिल, CNC लेज़र-कट मेन गेट और एंटी-रस्ट प्राइमर के साथ फैब्रिकेशन।',
+        rateEn: 'Starts ₹95 / kg',
+        rateHi: 'शुरुआत ₹95 / किलो'
+      },
+      {
+        id: 'interior-exterior-painting',
+        category: 'painting',
+        icon: '🎨',
+        tagEn: 'Painting',
+        tagHi: 'पेंटिंग',
+        titleEn: '2-Coat Putty & Royal Emulsion',
+        titleHi: '2-कोट पुट्टी और रॉयल इमल्शन पेंट',
+        descEn: 'Smooth Birla/JK wall putty leveling, primer, and washable interior luxury emulsion with dust-free sanding.',
+        descHi: 'बिरला/JK वॉल पुट्टी, प्राइमर और वॉशेबल लग्ज़री इमल्शन पेंटिंग की स्मूथ फिनिशिंग।',
+        rateEn: 'Starts ₹18 / sq.ft',
+        rateHi: 'शुरुआत ₹18 / वर्ग फुट'
+      },
+      {
+        id: 'exterior-weatherproof',
+        category: 'painting',
+        icon: '🏠',
+        tagEn: 'Painting',
+        tagHi: 'पेंटिंग',
+        titleEn: 'Exterior Weatherproof & Texture',
+        titleHi: 'एक्सटीरियर वेदरप्रूफ और टेक्सचर पेंट',
+        descEn: 'All-weather exterior shield coatings, roof damp-proofing, and designer accent wall textures.',
+        descHi: 'धूप और बारिश से बचाने वाला वेदर-शील्ड पेंट, छत की वॉटरप्रूफिंग और वॉल टेक्सचर डिज़ाइन।',
+        rateEn: 'Starts ₹22 / sq.ft',
+        rateHi: 'शुरुआत ₹22 / वर्ग फुट'
+      },
+      {
+        id: 'turnkey-renovation',
+        category: 'interiors',
+        icon: '🔑',
+        tagEn: 'Complete Package',
+        tagHi: 'कम्प्लीट पैकेज',
+        titleEn: 'Full Home Renovation Package',
+        titleHi: 'संपूर्ण घर रिनोवेशन पैकेज',
+        descEn: 'Combined discount package covering Interiors, Tiles, Railings, and Painting for new homes or full makeovers.',
+        descHi: 'नए घर या पूरे रिनोवेशन के लिए इंटीरियर, टाइल्स, रेलिंग और पेंटिंग का विशेष कॉम्बो पैकेज।',
+        rateEn: 'Save up to 15%',
+        rateHi: '15% तक की बचत'
+      }
+    ];
+
+    // Bilingual UI Dictionary
+    const i18nStrings = {
+      en: {
+        top_instant_est: 'Instant Estimate:',
+        brand_hours: 'Open Now • Closes 6:00 PM',
+        brand_share: 'Share HomeCraft',
+        nav_services: 'Services',
+        nav_visualizer: 'Before/After & Preview',
+        nav_estimator: 'Cost Estimator',
+        nav_combo: 'Combo Deals',
+        nav_faq: 'FAQ',
+        nav_process: 'How It Works',
+        nav_ecosystem: 'AKS Empire',
+        nav_contact: 'Contact',
+        nav_book: 'Book Site Visit',
+        hero_badge: 'Complete Home Solutions',
+        hero_title: 'Complete Home Interiors, Tiles, Railings & Painting',
+        hero_desc: 'Transform your new house or renovate your existing home with precision craftsmanship. End-to-end execution across Govindgarh, Rewa (M.P.) and the Vindhya region — under one trusted roof.',
+        hero_btn_est: 'Get Instant Estimate',
+        hero_btn_wa: 'WhatsApp Enquiry',
+        pillar_1: 'Interiors',
+        pillar_2: 'Tiles',
+        pillar_3: 'Railings',
+        pillar_4: 'Painting',
+        card_tag: 'Free Site Inspection',
+        card_title: 'Why Homeowners Choose HomeCraft',
+        card_sub: 'Transparent per-sq.ft rates, skilled craftsmen, and on-time project handover.',
+        usp_1_t: 'All 4 Core Trades Under One Roof:',
+        usp_1_d: ' No hassle of managing separate contractors for tiles, railings, interiors, and painting.',
+        usp_2_t: 'Branded Material Options:',
+        usp_2_d: ' Kajaria, Somany, Asian Paints, Jindal 304 SS, and marine-grade plywood.',
+        usp_3_t: 'Written Quotation & Timeline:',
+        usp_3_d: ' Clear material + labour breakdown before work starts.',
+        card_call_lbl: 'Direct Helpline',
+        card_btn: 'Book Visit →',
+        srv_badge: 'Our Craftsmanship',
+        srv_title: 'Complete Home Craft & Finishing Services',
+        srv_sub: 'Select a category below to explore our specialized residential and commercial services, or book directly on WhatsApp.',
+        flt_all: 'All Services',
+        flt_interiors: 'Home Interiors',
+        flt_tiles: 'Tiles & Granite',
+        flt_railings: 'Railings & Grills',
+        flt_painting: 'Painting & Putty',
+        ba_badge: 'Real Transformations',
+        ba_title: 'Slide to See Before & After Finishing',
+        ba_sub: 'Drag the center handle left or right to compare bare brick/plaster walls with HomeCraft\'s complete interior, tile, railing, and painting finish.',
+        ba_tab1: 'Living Room & Painting',
+        ba_tab2: 'Staircase Tiles & SS Railing',
+        ba_btn_before: 'Show Before',
+        ba_btn_after: 'Show After',
+        ba_lbl_before: 'Before (Raw Site)',
+        ba_lbl_after: 'After (HomeCraft)',
+        vis_badge: 'Interactive Preview',
+        vis_title: 'Test Wall Paint & Railing Finishes',
+        vis_sub: 'Tap different paint shades and railing styles to preview how they look together in a modern home.',
+        vis_wall_lbl: '1. Wall Paint Shade',
+        vis_rail_lbl: '2. Balcony / Stair Railing Finish',
+        est_badge: 'Instant Budget Calculator',
+        est_title: 'Estimate Your Home Work Cost in Seconds',
+        est_sub: 'Choose your service type, approximate area, and finish tier to see an instant ballpark estimate.',
+        est_step1: '1. Select Service Category',
+        est_step2: '2. Approximate Area / Length',
+        est_step3: '3. Quality & Material Package',
+        tier_std: 'Standard',
+        tier_std_d: 'Budget & durable finish',
+        tier_prm: 'Premium (Popular)',
+        tier_prm_d: 'Branded material + warranty',
+        tier_lux: 'Luxury Designer',
+        tier_lux_d: 'Custom architectural finish',
+        est_res_lbl: 'Estimated Project Budget',
+        est_inc_1: '• Free On-Site Measurement',
+        est_inc_2: '• Material + Skilled Labour',
+        est_inc_3: '• Exact Quote After Visit',
+        est_wa_btn: 'Send This Estimate on WhatsApp',
+        est_note: '*Final quotation depends on exact site measurement and material selection.',
+        cmb_badge: 'Bundle & Save More',
+        cmb_title: 'Build Your Home Combo Package (Save up to 15%)',
+        cmb_sub: 'Combine 2 or more services for your new home or renovation project to unlock special turnkey discounts.',
+        cmb_unlocked: 'Unlocked Combo Benefit',
+        cmb_btn: 'Claim Combo Offer on WhatsApp',
+        prc_badge: 'Simple & Transparent',
+        prc_title: 'How HomeCraft Executes Your Project',
+        prc_1_t: 'Free Site Visit',
+        prc_1_d: 'Our team visits your site in Govindgarh or Rewa for accurate measurements and layout discussion.',
+        prc_2_t: 'Design & Quote',
+        prc_2_d: 'Choose tile shades, railing patterns, paint colors, and receive a clear itemized quotation.',
+        prc_3_t: 'Supervised Work',
+        prc_3_d: 'Dedicated karigars complete interiors, tiling, railing fitting, and painting with quality checks.',
+        prc_4_t: 'Clean Handover',
+        prc_4_d: 'On-time project completion with final walkthrough and service warranty support.',
+        faq_badge: 'Common Questions',
+        faq_title: 'Frequently Asked Questions',
+        faq_q1: 'Do you work with both Material + Labour and Labour-only contracts?',
+        faq_a1: 'Yes! You can choose our complete turnkey package (branded material + skilled installation) or hire our expert craftsmen on a per-sq.ft labour rate if you have already purchased tiles, paint, or plywood.',
+        faq_q2: 'Which areas around Govindgarh and Rewa do you cover?',
+        faq_a2: 'We cover Govindgarh, Rewa city, Mukundpur, Bela, Rampur Baghelan, Gurh, and nearby areas across Rewa and Satna districts with free doorstep site measurement.',
+        faq_q3: 'Is there any warranty on SS Railings, Modular Interiors, and Painting?',
+        faq_a3: 'Yes. We use genuine Jindal 304 grade stainless steel (rust-free guarantee), branded Asian Paints/Berger emulsions with manufacturer warranty, and termite-resistant marine plywood for interiors.',
+        eco_title: 'Backed by the Trust of AKS EMPIRE',
+        eco_desc: 'HomeCraft is the dedicated home construction, interior, and renovation division of AKS Lifestyle & Services — serving families and businesses alongside our sister platforms.',
+        cnt_badge: 'Get In Touch',
+        cnt_title: 'Book a Free Site Visit Today',
+        cnt_sub: 'Visit our office in Govindgarh or call/WhatsApp our team for doorstep inspection across Rewa district.',
+        cnt_addr_lbl: 'Office & Service Area',
+        cnt_map_btn: 'Open in Google Maps',
+        cnt_phone_lbl: 'Call / WhatsApp Helpline',
+        cnt_hours_lbl: 'Mon – Sun: 9:00 AM – 6:00 PM',
+        cnt_web_lbl: 'Parent Portal',
+        cnt_wa_btn: 'Chat Directly on WhatsApp',
+        form_heading: 'Request Free Quote & Site Visit',
+        form_sub: 'Fill out your details below and your enquiry will open directly in WhatsApp for instant response.',
+        form_name: 'Your Full Name *',
+        form_phone: 'Mobile / WhatsApp Number *',
+        form_srv: 'Service Required *',
+        form_loc: 'Site Location / Village / Colony *',
+        form_notes: 'Project Details (Area, Rooms, Requirement)',
+        form_submit: 'Send Enquiry on WhatsApp →',
+        ftr_about: 'AKS LIFESTYLE & SERVICES | An AKS EMPIRE Venture. Your trusted one-stop destination in Govindgarh, Rewa (M.P.) for Home Interiors, Floor & Wall Tiles, Railings, and Painting solutions.',
+        ftr_links_hdr: 'QUICK LINKS',
+        ftr_units_hdr: 'OUR UNITS',
+        ftr_reach_hdr: 'REACH OUR CENTER',
+        ftr_call: 'Enquiry & Booking: +91 78048 72610',
+        ftr_help: 'Help & Support'
+      },
+      hi: {
+        top_instant_est: 'तुरंत बजट कॉल:',
+        brand_hours: 'अभी खुला है • शाम 6:00 बजे तक',
+        brand_share: 'HomeCraft शेयर करें',
+        nav_services: 'सेवाएं',
+        nav_visualizer: 'Before/After प्रीव्यू',
+        nav_estimator: 'खर्च कैलकुलेटर',
+        nav_combo: 'कॉम्बो ऑफर',
+        nav_faq: 'सवाल-जवाब',
+        nav_process: 'कार्य प्रक्रिया',
+        nav_ecosystem: 'AKS एम्पायर',
+        nav_contact: 'संपर्क करें',
+        nav_book: 'साइट विज़िट बुक करें',
+        hero_badge: 'संपूर्ण होम सॉल्यूशंस',
+        hero_title: 'संपूर्ण होम इंटीरियर, टाइल्स, रेलिंग और पेंटिंग',
+        hero_desc: 'अपने नए घर को संवारें या पुराने घर का रिनोवेशन कराएं। गोविंदगढ़, रीवा (म.प्र.) और विंध्य क्षेत्र में भरोसेमंद कारीगरी और समय पर डिलीवरी — एक ही छत के नीचे।',
+        hero_btn_est: 'तुरंत खर्च जानें',
+        hero_btn_wa: 'WhatsApp पर पूछें',
+        pillar_1: 'इंटीरियर',
+        pillar_2: 'टाइल्स',
+        pillar_3: 'रेलिंग',
+        pillar_4: 'पेंटिंग',
+        card_tag: 'फ्री साइट विज़िट',
+        card_title: 'HomeCraft ही क्यों चुनें?',
+        card_sub: 'पारदर्शी रेट, अनुभवी कारीगर और समय पर काम पूरा करने की गारंटी।',
+        usp_1_t: 'सभी 4 प्रमुख काम एक ही जगह:',
+        usp_1_d: ' टाइल्स, रेलिंग, इंटीरियर और पेंटिंग के लिए अलग-अलग ठेकेदार ढूंढने की झंझट नहीं।',
+        usp_2_t: 'ब्रांडेड मटेरियल विकल्प:',
+        usp_2_d: ' कजारिया, सोमानी, एशियन पेंट्स, जिंदल 304 स्टील और मरीन प्लाईवुड।',
+        usp_3_t: 'लिखित कोटेशन और समय-सीमा:',
+        usp_3_d: ' काम शुरू होने से पहले मटेरियल और लेबर का स्पष्ट विवरण।',
+        card_call_lbl: 'सीधी हेल्पलाइन',
+        card_btn: 'विज़िट बुक करें →',
+        srv_badge: 'हमारी सेवाएं',
+        srv_title: 'संपूर्ण होम क्राफ्ट और फिनिशिंग सेवाएं',
+        srv_sub: 'अपनी जरूरत के अनुसार कैटेगरी चुनें और सीधे WhatsApp पर कोटेशन प्राप्त करें।',
+        flt_all: 'सभी सेवाएं',
+        flt_interiors: 'होम इंटीरियर',
+        flt_tiles: 'टाइल्स और ग्रेनाइट',
+        flt_railings: 'रेलिंग और ग्रिल',
+        flt_painting: 'पेंटिंग और पुट्टी',
+        ba_badge: 'असली बदलाव',
+        ba_title: 'स्लाइड करके पहले और बाद की फिनिशिंग देखें',
+        ba_sub: 'बीच वाले बटन को दाएं-बाएं खींचकर कच्ची दीवार और HomeCraft की प्रीमियम फिनिशिंग का अंतर देखें।',
+        ba_tab1: 'लिविंग रूम और पेंटिंग',
+        ba_tab2: 'सीढ़ी टाइल्स और स्टील रेलिंग',
+        ba_btn_before: 'पहले (Before) देखें',
+        ba_btn_after: 'बाद में (After) देखें',
+        ba_lbl_before: 'पहले (कच्ची साइट)',
+        ba_lbl_after: 'बाद में (HomeCraft)',
+        vis_badge: 'लाइव कलर प्रीव्यू',
+        vis_title: 'दीवार के रंग और रेलिंग डिज़ाइन टेस्ट करें',
+        vis_sub: 'अलग-अलग पेंट शेड्स और रेलिंग स्टाइल पर क्लिक करके उनका लाइव लुक देखें।',
+        vis_wall_lbl: '1. दीवार का पेंट शेड चुनें',
+        vis_rail_lbl: '2. बालकनी / सीढ़ी रेलिंग फिनिश',
+        est_badge: 'तुरंत बजट कैलकुलेटर',
+        est_title: 'कुछ ही सेकंड में अपने काम का अनुमानित खर्च जानें',
+        est_sub: 'सेवा का प्रकार, क्षेत्रफल (sq.ft) और क्वालिटी चुनें और तुरंत अनुमानित बजट देखें।',
+        est_step1: '1. सेवा चुनें',
+        est_step2: '2. अनुमानित क्षेत्रफल / लंबाई',
+        est_step3: '3. क्वालिटी और मटेरियल पैकेज',
+        tier_std: 'स्टैंडर्ड',
+        tier_std_d: 'बजट और टिकाऊ फिनिश',
+        tier_prm: 'प्रीमियम (लोकप्रिय)',
+        tier_prm_d: 'ब्रांडेड मटेरियल + वारंटी',
+        tier_lux: 'लग्ज़री डिज़ाइनर',
+        tier_lux_d: 'कस्टम आर्किटेक्चरल फिनिश',
+        est_res_lbl: 'अनुमानित प्रोजेक्ट बजट',
+        est_inc_1: '• साइट पर फ्री नाप-जोख',
+        est_inc_2: '• ब्रांडेड मटेरियल + कुशल लेबर',
+        est_inc_3: '• विज़िट के बाद पक्का कोटेशन',
+        est_wa_btn: 'यह एस्टीमेट WhatsApp पर भेजें',
+        est_note: '*अंतिम रेट साइट की नाप और चुने गए मटेरियल पर निर्भर करेगा।',
+        cmb_badge: 'कॉम्बो पैकेज ऑफर',
+        cmb_title: 'कॉम्बो पैकेज बनाएं और 15% तक बचत करें',
+        cmb_sub: 'एक साथ 2 या अधिक सेवाएं चुनने पर लेबर और सुपरविज़न में विशेष छूट पाएं।',
+        cmb_unlocked: 'आपका कॉम्बो लाभ',
+        cmb_btn: 'WhatsApp पर कॉम्बो ऑफर बुक करें',
+        prc_badge: 'आसान और पारदर्शी',
+        prc_title: 'HomeCraft कैसे काम करता है',
+        prc_1_t: 'फ्री साइट विज़िट',
+        prc_1_d: 'हमारी टीम गोविंदगढ़ या रीवा में आपकी साइट पर आकर सही नाप और डिज़ाइन समझती है।',
+        prc_2_t: 'डिज़ाइन और कोटेशन',
+        prc_2_d: 'टाइल्स, रेलिंग डिज़ाइन और पेंट शेड्स चुनें और स्पष्ट कोटेशन पाएं।',
+        prc_3_t: 'सुपरवाइज्ड काम',
+        prc_3_d: 'अनुभवी कारीगरों द्वारा इंटीरियर, टाइल्स, रेलिंग और पेंटिंग की बेहतरीन फिनिशिंग।',
+        prc_4_t: 'समय पर हैंडओवर',
+        prc_4_d: 'तय समय पर काम पूरा कर फाइनल निरीक्षण के साथ हैंडओवर।',
+        faq_badge: 'अक्सर पूछे जाने वाले सवाल',
+        faq_title: 'ग्राहकों के सामान्य प्रश्न (FAQ)',
+        faq_q1: 'क्या आप मटेरियल के साथ और सिर्फ लेबर रेट दोनों तरह से काम करते हैं?',
+        faq_a1: 'जी हाँ! आप मटेरियल + लेबर का पूरा पैकेज ले सकते हैं, या यदि आपने टाइल्स, पेंट या प्लाईवुड खरीद लिया है तो सिर्फ हमारे अनुभवी कारीगरों से लेबर रेट पर काम करवा सकते हैं।',
+        faq_q2: 'गोविंदगढ़ और रीवा के किन-किन क्षेत्रों में आपकी सेवा उपलब्ध है?',
+        faq_a2: 'हमारी टीम गोविंदगढ़, रीवा शहर, मुकुंदपुर, बेला, रामपुर बघेलान, गुढ़ और आसपास के सभी क्षेत्रों में फ्री साइट विज़िट और काम करती है।',
+        faq_q3: 'क्या स्टील रेलिंग, मॉड्यूलर इंटीरियर और पेंटिंग पर वारंटी मिलती है?',
+        faq_a3: 'जी हाँ, हम असली जिंदल 304 स्टील (जंग-रोधी गारंटी), ब्रांडेड एशियन पेंट्स/बर्जर पेंट और दीमक-रोधी मरीन प्लाईवुड का उपयोग करते हैं।',
+        eco_title: 'AKS EMPIRE के भरोसे के साथ',
+        eco_desc: 'HomeCraft, AKS Lifestyle & Services का समर्पित होम इंटीरियर और रिनोवेशन वेंचर है।',
+        cnt_badge: 'संपर्क करें',
+        cnt_title: 'आज ही फ्री साइट विज़िट बुक करें',
+        cnt_sub: 'गोविंदगढ़ ऑफिस आएं या पूरे रीवा जिले में होम विज़िट के लिए कॉल/WhatsApp करें।',
+        cnt_addr_lbl: 'ऑफिस और सेवा क्षेत्र',
+        cnt_map_btn: 'Google Maps पर लोकेशन देखें',
+        cnt_phone_lbl: 'कॉल / WhatsApp हेल्पलाइन',
+        cnt_hours_lbl: 'सोम – रवि: सुबह 9:00 – शाम 6:00',
+        cnt_web_lbl: 'मुख्य वेबसाइट',
+        cnt_wa_btn: 'सीधे WhatsApp पर बात करें',
+        form_heading: 'फ्री कोटेशन और साइट विज़िट फॉर्म',
+        form_sub: 'नीचे अपनी जानकारी भरें, तुरंत जवाब के लिए आपका संदेश सीधे WhatsApp पर खुल जाएगा।',
+        form_name: 'आपका पूरा नाम *',
+        form_phone: 'मोबाइल / WhatsApp नंबर *',
+        form_srv: 'आवश्यक सेवा चुनें *',
+        form_loc: 'साइट का पता / गाँव / कॉलोनी *',
+        form_notes: 'काम का विवरण (क्षेत्रफल, कमरे आदि)',
+        form_submit: 'WhatsApp पर जानकारी भेजें →',
+        ftr_about: 'AKS LIFESTYLE & SERVICES | An AKS EMPIRE Venture। गोविंदगढ़, रीवा (म.प्र.) में होम इंटीरियर, टाइल्स, रेलिंग और पेंटिंग के लिए आपका भरोसेमंद केंद्र।',
+        ftr_links_hdr: 'क्विक लिंक्स',
+        ftr_units_hdr: 'हमारी यूनिट्स',
+        ftr_reach_hdr: 'हमारे केंद्र पर संपर्क करें',
+        ftr_call: 'पूछताछ और बुकिंग: +91 78048 72610',
+        ftr_help: 'सहायता और सपोर्ट'
+      }
+    };
+
+    // Toggle EN / HI Language
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'hi' : 'en';
+      document.getElementById('langLabel').textContent = currentLang === 'en' ? 'हिंदी' : 'English';
+
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (i18nStrings[currentLang][key]) {
+          el.textContent = i18nStrings[currentLang][key];
+        }
+      });
+
+      renderServices();
+      updateEstimatorUI();
+      updateBusinessStatus();
+    }
+
+    // Mobile Menu Controls
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenuDrawer').classList.toggle('hidden');
+    }
+
+    function closeMobileMenu() {
+      document.getElementById('mobileMenuDrawer').classList.add('hidden');
+    }
+
+    // Filter Services
+    function filterServices(category) {
+      currentFilter = category;
+      document.querySelectorAll('.filter-btn').forEach((btn) => {
+        if (btn.getAttribute('data-filter') === category) {
+          btn.className = 'filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-navy text-white shadow-xs transition cursor-pointer';
+        } else {
+          btn.className = 'filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-navy transition cursor-pointer';
+        }
+      });
+      renderServices();
+    }
+
+    // Render Service Cards
+    function renderServices() {
+      const grid = document.getElementById('servicesGrid');
+      const filtered = currentFilter === 'all'
+        ? servicesData
+        : servicesData.filter((s) => s.category === currentFilter);
+
+      grid.innerHTML = filtered.map((srv) => {
+        const tag = currentLang === 'en' ? srv.tagEn : srv.tagHi;
+        const title = currentLang === 'en' ? srv.titleEn : srv.titleHi;
+        const desc = currentLang === 'en' ? srv.descEn : srv.descHi;
+        const rate = currentLang === 'en' ? srv.rateEn : srv.rateHi;
+        const btnTxt = currentLang === 'en' ? 'Enquire on WhatsApp' : 'WhatsApp पर पूछें';
+
+        return `
+          <div class="bg-white rounded-3xl p-6 border border-slate-200/90 hover:border-gold shadow-2xs hover:shadow-md transition flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class="w-12 h-12 rounded-2xl bg-ivory border border-slate-200 flex items-center justify-center text-2xl">
+                  ${srv.icon}
+                </div>
+                <span class="px-3 py-1 rounded-full bg-teal-light text-teal font-bold text-xs">${tag}</span>
+              </div>
+              <h3 class="font-display font-extrabold text-lg sm:text-xl text-navy">${title}</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">${desc}</p>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+              <span class="text-xs font-extrabold text-terracotta">${rate}</span>
+              <button
+                type="button"
+                onclick="enquireService('${srv.titleEn}')"
+                class="px-3.5 py-2 rounded-xl bg-navy hover:bg-navy-light text-white font-bold text-xs transition cursor-pointer"
+              >
+                ${btnTxt} →
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Cost Estimator Controls
+    function selectEstService(srv) {
+      estState.service = srv;
+      document.querySelectorAll('.est-srv-btn').forEach((btn) => {
+        if (btn.getAttribute('data-est-srv') === srv) {
+          btn.className = 'est-srv-btn p-3 rounded-2xl border-2 border-navy bg-navy text-white font-bold text-xs sm:text-sm text-center transition cursor-pointer';
+        } else {
+          btn.className = 'est-srv-btn p-3 rounded-2xl border-2 border-slate-200 bg-white text-slate-700 font-bold text-xs sm:text-sm text-center hover:border-navy transition cursor-pointer';
+        }
+      });
+
+      const slider = document.getElementById('areaRange');
+      const unitEl = document.getElementById('areaUnitDisplay');
+      if (srv === 'railings') {
+        slider.min = 20;
+        slider.max = 500;
+        slider.step = 5;
+        slider.value = 80;
+        unitEl.textContent = 'r.ft';
+      } else {
+        slider.min = 100;
+        slider.max = 3000;
+        slider.step = 25;
+        slider.value = 450;
+        unitEl.textContent = 'sq.ft';
+      }
+      updateEstimatorUI();
+    }
+
+    function selectEstTier(tier) {
+      estState.tier = tier;
+      document.querySelectorAll('.est-tier-btn').forEach((btn) => {
+        if (btn.getAttribute('data-est-tier') === tier) {
+          btn.className = 'est-tier-btn p-3.5 rounded-2xl border-2 border-gold bg-gold-light/60 text-left transition cursor-pointer';
+        } else {
+          btn.className = 'est-tier-btn p-3.5 rounded-2xl border-2 border-slate-200 bg-white text-left transition cursor-pointer';
+        }
+      });
+      updateEstimatorUI();
+    }
+
+    function updateEstimatorUI() {
+      const area = parseInt(document.getElementById('areaRange').value, 10);
+      estState.area = area;
+      document.getElementById('areaValDisplay').textContent = area.toLocaleString('en-IN');
+
+      const rateMatrix = {
+        interiors: { standard: [240, 290], premium: [320, 380], luxury: [480, 620] },
+        tiles: { standard: [75, 95], premium: [110, 140], luxury: [165, 220] },
+        railings: { standard: [420, 520], premium: [650, 820], luxury: [1100, 1450] },
+        painting: { standard: [16, 20], premium: [24, 30], luxury: [38, 48] }
+      };
+
+      const [minRate, maxRate] = rateMatrix[estState.service][estState.tier];
+      const minTotal = area * minRate;
+      const maxTotal = area * maxRate;
+      const unit = estState.service === 'railings' ? 'r.ft' : 'sq.ft';
+
+      document.getElementById('estPriceRange').textContent =
+        `₹${minTotal.toLocaleString('en-IN')} – ₹${maxTotal.toLocaleString('en-IN')}`;
+
+      const breakdownEl = document.getElementById('estBreakdownText');
+      if (currentLang === 'en') {
+        breakdownEl.textContent = `Includes branded material & skilled installation for ${area.toLocaleString('en-IN')} ${unit} (${estState.tier.toUpperCase()} Tier).`;
+      } else {
+        breakdownEl.textContent = `${area.toLocaleString('en-IN')} ${unit} (${estState.tier.toUpperCase()} पैकेज) के लिए ब्रांडेड मटेरियल और लेबर सहित अनुमानित खर्च।`;
+      }
+    }
+
+    // WhatsApp Helpers
+    function openWhatsAppURL(message) {
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    function openWhatsAppGeneral() {
+      openWhatsAppURL('Hello HomeCraft (AKS Lifestyle & Services), I would like to enquire about home services (Interiors / Tiles / Railings / Painting).');
+    }
+
+    function enquireService(serviceTitle) {
+      openWhatsAppURL(`Hello HomeCraft, I am interested in "${serviceTitle}". Please share details and schedule a free site visit.`);
+    }
+
+    function sendEstimateToWhatsApp() {
+      const priceText = document.getElementById('estPriceRange').textContent.trim();
+      const unit = estState.service === 'railings' ? 'r.ft' : 'sq.ft';
+      const msg = `Hello HomeCraft! I calculated an estimate on your website:\n• Service: ${estState.service.toUpperCase()}\n• Area/Length: ${estState.area} ${unit}\n• Package: ${estState.tier.toUpperCase()}\n• Estimated Budget: ${priceText}\nPlease arrange a free site visit.`;
+      openWhatsAppURL(msg);
+    }
+
+    function submitQuoteForm(event) {
+      event.preventDefault();
+      const name = document.getElementById('custName').value.trim();
+      const phone = document.getElementById('custPhone').value.trim();
+      const service = document.getElementById('custService').value;
+      const location = document.getElementById('custLocation').value.trim();
+      const notes = document.getElementById('custNotes').value.trim();
+
+      const msg = `Hello HomeCraft (AKS Lifestyle & Services),\nNew Site Visit & Quote Request:\n• Name: ${name}\n• Phone: ${phone}\n• Service: ${service}\n• Location: ${location}\n• Details: ${notes || 'N/A'}`;
+      openWhatsAppURL(msg);
+    }
+
+    // Share HomeCraft Function (with Clipboard Fallback)
+    function shareHomeCraft() {
+      const shareText = 'HomeCraft (AKS Lifestyle & Services) — Complete Home Interiors, Tiles, Railings & Painting in Govindgarh, Rewa (M.P.). Call/WhatsApp: +91 7804872610';
+      const shareUrl = window.location.href;
+
+      if (navigator.share) {
+        navigator.share({
+          title: 'HomeCraft | AKS Lifestyle & Services',
+          text: shareText,
+          url: shareUrl
+        }).catch(() => {});
+      } else {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = `${shareText} ${shareUrl}`;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+
+        const toast = document.getElementById('toastBanner');
+        toast.textContent = currentLang === 'en' ? 'HomeCraft details copied to clipboard!' : 'HomeCraft की जानकारी कॉपी हो गई है!';
+        toast.classList.remove('hidden');
+        setTimeout(() => toast.classList.add('hidden'), 3000);
+      }
+    }
+
+    // Live Business Hours Status Check (9:00 AM - 6:00 PM)
+    function updateBusinessStatus() {
+      const now = new Date();
+      const hour = now.getHours();
+      const isOpen = hour >= 9 && hour < 18;
+      const pill = document.getElementById('businessStatusPill');
+      const dot = document.getElementById('businessStatusDot');
+      const textEl = document.getElementById('businessStatusText');
+      if (!pill || !dot || !textEl) return;
+
+      if (isOpen) {
+        pill.className = 'inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-50 border border-emerald-300/80 text-emerald-900 text-xs sm:text-sm font-bold shadow-2xs';
+        dot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-500';
+        textEl.textContent = currentLang === 'en' ? 'Open Now • Closes 6:00 PM' : 'अभी खुला है • शाम 6:00 बजे तक';
+      } else {
+        pill.className = 'inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-50 border border-amber-300 text-amber-900 text-xs sm:text-sm font-bold shadow-2xs';
+        dot.className = 'w-2.5 h-2.5 rounded-full bg-amber-500';
+        textEl.textContent = currentLang === 'en' ? 'Opens at 9:00 AM' : 'सुबह 9:00 बजे खुलेगा';
+      }
+    }
+
+    // 1. Before & After Interactive Slider Logic with Realistic Photography
+    let currentBAScene = 'living';
+    let currentBAPercent = 85;
+
+    function setBASliderPercent(pct) {
+      currentBAPercent = Math.max(5, Math.min(95, pct));
+      const beforeLayer = document.getElementById('baBeforeLayer');
+      const handle = document.getElementById('baHandle');
+      if (beforeLayer && handle) {
+        beforeLayer.style.clipPath = `inset(0 ${100 - currentBAPercent}% 0 0)`;
+        handle.style.left = `${currentBAPercent}%`;
+      }
+    }
+
+    function setBAScene(scene) {
+      currentBAScene = scene;
+      document.querySelectorAll('.ba-scene-btn').forEach((btn) => {
+        if (btn.getAttribute('data-ba-btn') === scene) {
+          btn.className = 'ba-scene-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-navy text-white transition cursor-pointer';
+        } else {
+          btn.className = 'ba-scene-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-navy transition cursor-pointer';
+        }
+      });
+
+      const beforeEl = document.getElementById('baBeforeLayer');
+      const afterEl = document.getElementById('baAfterLayer');
+      const beforeText = i18nStrings[currentLang].ba_lbl_before;
+      const afterText = i18nStrings[currentLang].ba_lbl_after;
+
+      if (scene === 'living') {
+        beforeEl.innerHTML = `
+          <div class="relative w-full h-full bg-stone-700">
+            <img
+              src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80"
+              onerror="this.src='https://placehold.co/1200x700/57534E/F5F5F4?text=Unplastered+Raw+Room'"
+              alt="Before Renovation Raw Room"
+              class="w-full h-full object-cover grayscale contrast-110 brightness-90"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/25"></div>
+            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-slate-900/90 text-white text-[11px] sm:text-xs font-extrabold tracking-wider uppercase shadow-md whitespace-nowrap">
+              ${beforeText}
+            </span>
+            <div class="absolute bottom-4 left-4 right-4 text-white text-xs sm:text-sm font-semibold">
+              ${currentLang === 'en' ? 'Raw Unplastered Wall & Rough Cement Flooring' : 'कच्ची बिना प्लास्टर दीवार और रफ सीमेंट फर्श'}
+            </div>
+          </div>`;
+        afterEl.innerHTML = `
+          <div class="relative w-full h-full bg-navy">
+            <img
+              src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80"
+              onerror="this.src='https://placehold.co/1200x700/10273D/D49A3A?text=HomeCraft+Luxury+Living+Room'"
+              alt="After HomeCraft Interior & Painting"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/25"></div>
+            <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-teal text-white text-[11px] sm:text-xs font-extrabold tracking-wider uppercase shadow-md whitespace-nowrap">
+              ${afterText}
+            </span>
+            <div class="absolute bottom-4 left-4 right-4 text-right text-white text-xs sm:text-sm font-semibold">
+              ${currentLang === 'en' ? 'Royal Emulsion Paint, False Ceiling & Vitrified Tiles' : 'रॉयल इमल्शन पेंट, फॉल सीलिंग और विट्रिफाइड टाइल्स'}
+            </div>
+          </div>`;
+      } else {
+        beforeEl.innerHTML = `
+          <div class="relative w-full h-full bg-zinc-700">
+            <img
+              src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80"
+              onerror="this.src='https://placehold.co/1200x700/52525B/F4F4F5?text=Unfinished+Concrete+Stairs'"
+              alt="Before Concrete Staircase"
+              class="w-full h-full object-cover grayscale contrast-110 brightness-90"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/25"></div>
+            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-slate-900/90 text-white text-[11px] sm:text-xs font-extrabold tracking-wider uppercase shadow-md whitespace-nowrap">
+              ${beforeText}
+            </span>
+            <div class="absolute bottom-4 left-4 right-4 text-white text-xs sm:text-sm font-semibold">
+              ${currentLang === 'en' ? 'Bare Concrete Steps Without Railing' : 'बिना रेलिंग और टाइल्स की कच्ची सीढ़ियां'}
+            </div>
+          </div>`;
+        afterEl.innerHTML = `
+          <div class="relative w-full h-full bg-navy">
+            <img
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+              onerror="this.src='https://placehold.co/1200x700/10273D/168F85?text=Granite+Steps+and+SS+Railing'"
+              alt="After Granite Tiles and Glass Railing"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/25"></div>
+            <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-teal text-white text-[11px] sm:text-xs font-extrabold tracking-wider uppercase shadow-md whitespace-nowrap">
+              ${afterText}
+            </span>
+            <div class="absolute bottom-4 left-4 right-4 text-right text-white text-xs sm:text-sm font-semibold">
+              ${currentLang === 'en' ? 'Granite Staircase Molding & Toughened Glass / SS Railing' : 'ग्रेनाइट सीढ़ी मोल्डिंग और ग्लास / स्टील रेलिंग'}
+            </div>
+          </div>`;
+      }
+
+      setBASliderPercent(currentBAPercent);
+    }
+
+    function initBASlider() {
+      const container = document.getElementById('baContainer');
+      let dragging = false;
+
+      const updatePos = (clientX) => {
+        const rect = container.getBoundingClientRect();
+        const pct = ((clientX - rect.left) / rect.width) * 100;
+        setBASliderPercent(pct);
+      };
+
+      container.addEventListener('mousedown', (e) => { dragging = true; updatePos(e.clientX); });
+      window.addEventListener('mouseup', () => { dragging = false; });
+      window.addEventListener('mousemove', (e) => { if (dragging) updatePos(e.clientX); });
+
+      container.addEventListener('touchstart', (e) => { dragging = true; updatePos(e.touches[0].clientX); }, { passive: true });
+      window.addEventListener('touchend', () => { dragging = false; });
+      container.addEventListener('touchmove', (e) => { if (dragging) updatePos(e.touches[0].clientX); }, { passive: true });
+    }
+
+    // 2. Paint & Railing Visualizer Logic
+    let visWall = 'Royal Soft Ivory';
+    let visRail = 'SS 304 Steel';
+
+    function setWallColor(hex, name) {
+      visWall = name;
+      document.getElementById('roomPreviewBox').style.backgroundColor = hex;
+      document.getElementById('selectedWallName').textContent = `Selected: ${name}`;
+      document.getElementById('previewBadgeText').textContent = `${visWall} + ${visRail}`;
+    }
+
+    function setRailingStyle(style) {
+      document.querySelectorAll('.rail-vis-btn').forEach((btn) => {
+        if (btn.getAttribute('data-rail-btn') === style) {
+          btn.className = 'rail-vis-btn py-2 px-2.5 rounded-xl border-2 border-navy bg-navy text-white text-xs font-bold cursor-pointer';
+        } else {
+          btn.className = 'rail-vis-btn py-2 px-2.5 rounded-xl border-2 border-slate-200 bg-white text-slate-700 text-xs font-bold cursor-pointer';
+        }
+      });
+
+      const graphic = document.getElementById('previewRailingGraphic');
+      if (style === 'ss304') {
+        visRail = 'SS 304 Steel';
+        graphic.className = 'h-12 w-full border-t-4 border-slate-400 flex justify-around items-stretch bg-gradient-to-b from-slate-200/40 to-transparent';
+        graphic.innerHTML = '<div class="w-1.5 bg-slate-400"></div><div class="w-1.5 bg-slate-400"></div><div class="w-1.5 bg-slate-400"></div><div class="w-1.5 bg-slate-400"></div><div class="w-1.5 bg-slate-400"></div>';
+      } else if (style === 'glass') {
+        visRail = 'Toughened Glass';
+        graphic.className = 'h-12 w-full border-t-4 border-amber-700 flex justify-around items-stretch bg-teal-300/25 backdrop-blur-xs';
+        graphic.innerHTML = '<div class="w-2 bg-amber-800"></div><div class="w-2 bg-amber-800"></div><div class="w-2 bg-amber-800"></div>';
+      } else {
+        visRail = 'Matte Black MS';
+        graphic.className = 'h-12 w-full border-t-4 border-zinc-900 flex justify-around items-stretch bg-transparent';
+        graphic.innerHTML = '<div class="w-1.5 bg-zinc-900"></div><div class="w-1.5 bg-zinc-900"></div><div class="w-1.5 bg-zinc-900"></div><div class="w-1.5 bg-zinc-900"></div><div class="w-1.5 bg-zinc-900"></div><div class="w-1.5 bg-zinc-900"></div>';
+      }
+      document.getElementById('previewBadgeText').textContent = `${visWall} + ${visRail}`;
+    }
+
+    // 3. Combo Package Builder Logic
+    function updateComboBuilder() {
+      const checked = Array.from(document.querySelectorAll('.combo-chk:checked'));
+      const count = checked.length;
+      const badge = document.getElementById('comboDiscountBadge');
+      const title = document.getElementById('comboTitleResult');
+      const desc = document.getElementById('comboDescResult');
+
+      document.querySelectorAll('.combo-card').forEach((card) => {
+        const input = card.querySelector('input');
+        if (input.checked) {
+          card.className = 'combo-card flex items-start gap-3.5 p-5 rounded-3xl bg-white/10 border-2 border-gold cursor-pointer transition';
+        } else {
+          card.className = 'combo-card flex items-start gap-3.5 p-5 rounded-3xl bg-white/5 border-2 border-white/15 hover:border-white/40 cursor-pointer transition';
+        }
+      });
+
+      if (count <= 1) {
+        badge.textContent = 'Select 2+ for Discount';
+        title.textContent = `${count} Service Selected`;
+        desc.textContent = 'Select at least 2 services to unlock 8% to 15% turnkey bundle savings.';
+      } else if (count === 2) {
+        badge.textContent = '8% Combo Discount';
+        title.textContent = '2 Services Bundle Unlocked';
+        desc.textContent = 'Includes free site measurement + 8% discount on total labour & supervision charges.';
+      } else if (count === 3) {
+        badge.textContent = '12% Combo Discount';
+        title.textContent = '3 Services Super Bundle';
+        desc.textContent = 'Includes priority scheduling + 12% savings on combined execution charges.';
+      } else {
+        badge.textContent = '15% Turnkey VIP Discount';
+        title.textContent = 'All 4 Services Complete Home Pack';
+        desc.textContent = 'Maximum 15% discount + dedicated site supervisor + complimentary deep post-work cleanup.';
+      }
+    }
+
+    function claimComboOnWhatsApp() {
+      const selected = Array.from(document.querySelectorAll('.combo-chk:checked')).map((el) => el.value);
+      const offer = document.getElementById('comboDiscountBadge').textContent;
+      const list = selected.length ? selected.join(', ') : 'General Home Services';
+      openWhatsAppURL(`Hello HomeCraft! I want to claim the Combo Offer (${offer}) for:\n• Services: ${list}\nPlease share a combined quotation and schedule a site visit.`);
+    }
+
+    // 4. FAQ Accordion Toggle
+    function toggleFaq(index) {
+      const items = document.querySelectorAll('#faqAccordion > div');
+      items.forEach((item, idx) => {
+        const ans = item.querySelector('.faq-ans');
+        const icon = item.querySelector('.faq-icon');
+        if (idx === index) {
+          const isHidden = ans.classList.contains('hidden');
+          ans.classList.toggle('hidden');
+          icon.textContent = isHidden ? '−' : '+';
+        } else {
+          ans.classList.add('hidden');
+          icon.textContent = '+';
+        }
+      });
+    }
+
+    // Initialize Page
+    window.addEventListener('DOMContentLoaded', () => {
+      renderServices();
+      updateEstimatorUI();
+      updateBusinessStatus();
+      setBAScene('living');
+      initBASlider();
+      updateComboBuilder();
+    });
+  </script>
+</body>
+</html>
