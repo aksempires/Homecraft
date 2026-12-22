@@ -1,0 +1,418 @@
+{
+  "updatedAt": 1797938047696,
+  "brand": {
+    "namePart1": "Home",
+    "namePart2": "Craft",
+    "subtitle": "INTERIORS • TILES • RAILINGS • PAINTING",
+    "logo": "",
+    "parentUnit": "AKS LIFESTYLE & SERVICES",
+    "parentVenture": "An AKS EMPIRE Venture",
+    "openHour": 9,
+    "closeHour": 18,
+    "heroBadgeEn": "Complete Home Solutions",
+    "heroBadgeHi": "संपूर्ण होम सॉल्यूशंस",
+    "heroTitleEn": "Complete Home Interiors, Tiles, Railings & Painting",
+    "heroTitleHi": "संपूर्ण होम इंटीरियर, टाइल्स, रेलिंग और पेंटिंग",
+    "heroDescEn": "Transform your new house or renovate your existing home with precision craftsmanship. End-to-end execution across Govindgarh, Rewa (M.P.) and the Vindhya region — under one trusted roof.",
+    "heroDescHi": "अपने नए घर को संवारें या पुराने घर का रिनोवेशन कराएं। गोविंदगढ़, रीवा (म.प्र.) और विंध्य क्षेत्र में भरोसेमंद कारीगरी और समय पर डिलीवरी — एक ही छत के नीचे।",
+    "usps": [
+      {
+        "titleEn": "All 4 Core Trades Under One Roof:",
+        "titleHi": "सभी 4 प्रमुख काम एक ही जगह:",
+        "descEn": "No hassle of managing separate contractors for tiles, railings, interiors, and painting.",
+        "descHi": "टाइल्स, रेलिंग, इंटीरियर और पेंटिंग के लिए अलग-अलग ठेकेदार ढूंढने की झंझट नहीं।"
+      },
+      {
+        "titleEn": "Branded Material Options:",
+        "titleHi": "ब्रांडेड मटेरियल विकल्प:",
+        "descEn": "Kajaria, Somany, Asian Paints, Jindal 304 SS, and marine-grade plywood.",
+        "descHi": "कजारिया, सोमानी, एशियन पेंट्स, जिंदल 304 स्टील और मरीन प्लाईवुड।"
+      },
+      {
+        "titleEn": "Written Quotation & Timeline:",
+        "titleHi": "लिखित कोटेशन और समय-सीमा:",
+        "descEn": "Clear material + labour breakdown before work starts.",
+        "descHi": "काम शुरू होने से पहले मटेरियल और लेबर का स्पष्ट विवरण।"
+      }
+    ]
+  },
+  "menu": [
+    {
+      "label": "Services",
+      "labelHi": "सेवाएं",
+      "href": "#services",
+      "visible": true
+    },
+    {
+      "label": "Before/After & Preview",
+      "labelHi": "Before/After प्रीव्यू",
+      "href": "#visualizer",
+      "visible": true
+    },
+    {
+      "label": "Cost Estimator",
+      "labelHi": "खर्च कैलकुलेटर",
+      "href": "#estimator",
+      "visible": true
+    },
+    {
+      "label": "Combo Deals",
+      "labelHi": "कॉम्बो ऑफर",
+      "href": "#combo",
+      "visible": true
+    },
+    {
+      "label": "FAQ",
+      "labelHi": "सवाल-जवाब",
+      "href": "#faq",
+      "visible": true
+    },
+    {
+      "label": "Contact",
+      "labelHi": "संपर्क करें",
+      "href": "#contact",
+      "visible": true
+    }
+  ],
+  "services": [
+    {
+      "id": "modular-interiors",
+      "category": "interiors",
+      "icon": "🛋️",
+      "tagEn": "Interiors",
+      "tagHi": "इंटीरियर",
+      "titleEn": "Modular Kitchen & Wardrobes",
+      "titleHi": "मॉड्यूलर किचन और अलमारी",
+      "descEn": "Custom marine-plywood kitchens, soft-close channels, sliding wardrobes, and TV units tailored to your space.",
+      "descHi": "आपके घर के अनुसार मरीन-प्लाईवुड मॉड्यूलर किचन, सॉफ्ट-क्लोज ड्रॉअर, स्लाइडिंग वार्डरोब और टीवी यूनिट।",
+      "rateEn": "Starts ₹1,150 / sq.ft",
+      "rateHi": "शुरुआत ₹1,150 / वर्ग फुट",
+      "image": ""
+    },
+    {
+      "id": "false-ceiling",
+      "category": "interiors",
+      "icon": "✨",
+      "tagEn": "Interiors",
+      "tagHi": "इंटीरियर",
+      "titleEn": "POP & Gypsum False Ceiling",
+      "titleHi": "POP और जिप्सम फॉल सीलिंग",
+      "descEn": "Modern cove lighting ceilings, PVC wall panels, and decorative living room partitions with clean finishing.",
+      "descHi": "आधुनिक कोव लाइटिंग सीलिंग, PVC वॉल पैनल और लिविंग रूम पार्टीशन की बेहतरीन फिनिशिंग।",
+      "rateEn": "Starts ₹85 / sq.ft",
+      "rateHi": "शुरुआत ₹85 / वर्ग फुट",
+      "image": ""
+    },
+    {
+      "id": "floor-wall-tiles",
+      "category": "tiles",
+      "icon": "💠",
+      "tagEn": "Tiles & Granite",
+      "tagHi": "टाइल्स और ग्रेनाइट",
+      "titleEn": "Vitrified Floor & Wall Tiling",
+      "titleHi": "फ्लोर और वॉल टाइल्स फिटिंग",
+      "descEn": "Zero-joint vitrified flooring, bathroom anti-skid tiles, kitchen dado tiles, and elevation cladding.",
+      "descHi": "जीरो-जॉइंट विट्रिफाइड फ्लोरिंग, बाथरूम एंटी-स्किड टाइल्स, किचन टाइल्स और फ्रंट एलिवेशन टाइलिंग।",
+      "rateEn": "Labour + Material Available",
+      "rateHi": "लेबर + मटेरियल उपलब्ध",
+      "image": ""
+    },
+    {
+      "id": "granite-staircase",
+      "category": "tiles",
+      "icon": "🏛️",
+      "tagEn": "Tiles & Granite",
+      "tagHi": "टाइल्स और ग्रेनाइट",
+      "titleEn": "Granite Molding & Kitchen Tops",
+      "titleHi": "ग्रेनाइट मोल्डिंग और किचन प्लेटफॉर्म",
+      "descEn": "Precision granite staircase risers, double-molded kitchen countertops, and window frame stone work.",
+      "descHi": "सीढ़ियों के लिए ग्रेनाइट फिटिंग, डबल-मोल्डिंग किचन टॉप और खिड़की चौखट पत्थर का काम।",
+      "rateEn": "Custom Quote",
+      "rateHi": "कस्टम कोटेशन",
+      "image": ""
+    },
+    {
+      "id": "ss-glass-railings",
+      "category": "railings",
+      "icon": "🪜",
+      "tagEn": "Railings",
+      "tagHi": "रेलिंग",
+      "titleEn": "SS 304 & Toughened Glass Railings",
+      "titleHi": "स्टील (SS 304) और ग्लास रेलिंग",
+      "descEn": "Rust-proof Jindal 304 stainless steel balcony and staircase railings with toughened glass options.",
+      "descHi": "जंग-रोधी जिंदल 304 स्टेनलेस स्टील और टफन्ड ग्लास बालकनी व सीढ़ी रेलिंग फिटिंग।",
+      "rateEn": "Starts ₹450 / r.ft",
+      "rateHi": "शुरुआत ₹450 / रनिंग फुट",
+      "image": ""
+    },
+    {
+      "id": "ms-gates-grills",
+      "category": "railings",
+      "icon": "🛡️",
+      "tagEn": "Railings & Grills",
+      "tagHi": "रेलिंग और ग्रिल",
+      "titleEn": "Designer Main Gates & Window Grills",
+      "titleHi": "डिज़ाइनर मेन गेट और विंडो ग्रिल",
+      "descEn": "Heavy-duty MS safety grills, CNC laser-cut gates, and terrace pergola fabrication with anti-rust primer.",
+      "descHi": "मजबूत लोहे की सेफ्टी ग्रिल, CNC लेज़र-कट मेन गेट और एंटी-रस्ट प्राइमर के साथ फैब्रिकेशन।",
+      "rateEn": "Starts ₹95 / kg",
+      "rateHi": "शुरुआत ₹95 / किलो",
+      "image": ""
+    },
+    {
+      "id": "interior-exterior-painting",
+      "category": "painting",
+      "icon": "🎨",
+      "tagEn": "Painting",
+      "tagHi": "पेंटिंग",
+      "titleEn": "2-Coat Putty & Royal Emulsion",
+      "titleHi": "2-कोट पुट्टी और रॉयल इमल्शन पेंट",
+      "descEn": "Smooth Birla/JK wall putty leveling, primer, and washable interior luxury emulsion with dust-free sanding.",
+      "descHi": "बिरला/JK वॉल पुट्टी, प्राइमर और वॉशेबल लग्ज़री इमल्शन पेंटिंग की स्मूथ फिनिशिंग।",
+      "rateEn": "Starts ₹18 / sq.ft",
+      "rateHi": "शुरुआत ₹18 / वर्ग फुट",
+      "image": ""
+    },
+    {
+      "id": "exterior-weatherproof",
+      "category": "painting",
+      "icon": "🏠",
+      "tagEn": "Painting",
+      "tagHi": "पेंटिंग",
+      "titleEn": "Exterior Weatherproof & Texture",
+      "titleHi": "एक्सटीरियर वेदरप्रूफ और टेक्सचर पेंट",
+      "descEn": "All-weather exterior shield coatings, roof damp-proofing, and designer accent wall textures.",
+      "descHi": "धूप और बारिश से बचाने वाला वेदर-शील्ड पेंट, छत की वॉटरप्रूफिंग और वॉल टेक्सचर डिज़ाइन।",
+      "rateEn": "Starts ₹22 / sq.ft",
+      "rateHi": "शुरुआत ₹22 / वर्ग फुट",
+      "image": ""
+    },
+    {
+      "id": "turnkey-renovation",
+      "category": "interiors",
+      "icon": "🔑",
+      "tagEn": "Complete Package",
+      "tagHi": "कम्प्लीट पैकेज",
+      "titleEn": "Full Home Renovation Package",
+      "titleHi": "संपूर्ण घर रिनोवेशन पैकेज",
+      "descEn": "Combined discount package covering Interiors, Tiles, Railings, and Painting for new homes or full makeovers.",
+      "descHi": "नए घर या पूरे रिनोवेशन के लिए इंटीरियर, टाइल्स, रेलिंग और पेंटिंग का विशेष कॉम्बो पैकेज।",
+      "rateEn": "Save up to 15%",
+      "rateHi": "15% तक की बचत",
+      "image": ""
+    }
+  ],
+  "beforeAfter": [
+    {
+      "id": "living",
+      "tabEn": "Living Room & Painting",
+      "tabHi": "लिविंग रूम और पेंटिंग",
+      "beforeImg": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
+      "afterImg": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
+      "beforeCapEn": "Raw Unplastered Wall & Rough Cement Flooring",
+      "beforeCapHi": "कच्ची बिना प्लास्टर दीवार और रफ सीमेंट फर्श",
+      "afterCapEn": "Royal Emulsion Paint, False Ceiling & Vitrified Tiles",
+      "afterCapHi": "रॉयल इमल्शन पेंट, फॉल सीलिंग और विट्रिफाइड टाइल्स"
+    },
+    {
+      "id": "staircase",
+      "tabEn": "Staircase Tiles & SS Railing",
+      "tabHi": "सीढ़ी टाइल्स और स्टील रेलिंग",
+      "beforeImg": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80",
+      "afterImg": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "beforeCapEn": "Bare Concrete Steps Without Railing",
+      "beforeCapHi": "बिना रेलिंग और टाइल्स की कच्ची सीढ़ियां",
+      "afterCapEn": "Granite Staircase Molding & Toughened Glass / SS Railing",
+      "afterCapHi": "ग्रेनाइट सीढ़ी मोल्डिंग और ग्लास / स्टील रेलिंग"
+    }
+  ],
+  "paintSwatches": [
+    {
+      "hex": "#F4EFE6",
+      "name": "Royal Soft Ivory"
+    },
+    {
+      "hex": "#E6ECE8",
+      "name": "Misty Sage Green"
+    },
+    {
+      "hex": "#F3DFD6",
+      "name": "Warm Terracotta Blush"
+    },
+    {
+      "hex": "#DCE6F1",
+      "name": "Serene Sky Blue"
+    },
+    {
+      "hex": "#EFE6D5",
+      "name": "Champagne Sand"
+    }
+  ],
+  "estimatorRates": {
+    "interiors": {
+      "unit": "sq.ft",
+      "standardMin": 240,
+      "standardMax": 290,
+      "premiumMin": 320,
+      "premiumMax": 380,
+      "luxuryMin": 480,
+      "luxuryMax": 620
+    },
+    "tiles": {
+      "unit": "sq.ft",
+      "standardMin": 75,
+      "standardMax": 95,
+      "premiumMin": 110,
+      "premiumMax": 140,
+      "luxuryMin": 165,
+      "luxuryMax": 220
+    },
+    "railings": {
+      "unit": "r.ft",
+      "standardMin": 420,
+      "standardMax": 520,
+      "premiumMin": 650,
+      "premiumMax": 820,
+      "luxuryMin": 1100,
+      "luxuryMax": 1450
+    },
+    "painting": {
+      "unit": "sq.ft",
+      "standardMin": 16,
+      "standardMax": 20,
+      "premiumMin": 24,
+      "premiumMax": 30,
+      "luxuryMin": 38,
+      "luxuryMax": 48
+    }
+  },
+  "combo": {
+    "discount2": 8,
+    "discount3": 12,
+    "discount4": 15,
+    "items": [
+      {
+        "value": "Home Interiors",
+        "icon": "🛋️",
+        "titleEn": "Interiors",
+        "titleHi": "इंटीरियर",
+        "sub": "Modular Kitchen, Wardrobes, False Ceiling",
+        "defaultChecked": true
+      },
+      {
+        "value": "Floor & Wall Tiles",
+        "icon": "💠",
+        "titleEn": "Tiles",
+        "titleHi": "टाइल्स",
+        "sub": "Vitrified Flooring, Bathroom & Granite",
+        "defaultChecked": true
+      },
+      {
+        "value": "SS / Glass Railings",
+        "icon": "🪜",
+        "titleEn": "Railings",
+        "titleHi": "रेलिंग",
+        "sub": "SS 304 Balcony, Staircase & Main Gates",
+        "defaultChecked": false
+      },
+      {
+        "value": "Full Home Painting",
+        "icon": "🎨",
+        "titleEn": "Painting",
+        "titleHi": "पेंटिंग",
+        "sub": "2-Coat Putty, Royal Emulsion & Exterior",
+        "defaultChecked": false
+      }
+    ]
+  },
+  "steps": [
+    {
+      "num": "01",
+      "titleEn": "Free Site Visit",
+      "titleHi": "फ्री साइट विज़िट",
+      "descEn": "Our team visits your site in Govindgarh or Rewa for accurate measurements and layout discussion.",
+      "descHi": "हमारी टीम गोविंदगढ़ या रीवा में आपकी साइट पर आकर सही नाप और डिज़ाइन समझती है।"
+    },
+    {
+      "num": "02",
+      "titleEn": "Design & Quote",
+      "titleHi": "डिज़ाइन और कोटेशन",
+      "descEn": "Choose tile shades, railing patterns, paint colors, and receive a clear itemized quotation.",
+      "descHi": "टाइल्स, रेलिंग डिज़ाइन और पेंट शेड्स चुनें और स्पष्ट कोटेशन पाएं।"
+    },
+    {
+      "num": "03",
+      "titleEn": "Supervised Work",
+      "titleHi": "सुपरवाइज्ड काम",
+      "descEn": "Dedicated karigars complete interiors, tiling, railing fitting, and painting with quality checks.",
+      "descHi": "अनुभवी कारीगरों द्वारा इंटीरियर, टाइल्स, रेलिंग और पेंटिंग की बेहतरीन फिनिशिंग।"
+    },
+    {
+      "num": "04",
+      "titleEn": "Clean Handover",
+      "titleHi": "समय पर हैंडओवर",
+      "descEn": "On-time project completion with final walkthrough and service warranty support.",
+      "descHi": "तय समय पर काम पूरा कर फाइनल निरीक्षण के साथ हैंडओवर।"
+    }
+  ],
+  "faqs": [
+    {
+      "qEn": "Do you work with both Material + Labour and Labour-only contracts?",
+      "qHi": "क्या आप मटेरियल के साथ और सिर्फ लेबर रेट दोनों तरह से काम करते हैं?",
+      "aEn": "Yes! You can choose our complete turnkey package (branded material + skilled installation) or hire our expert craftsmen on a per-sq.ft labour rate if you have already purchased tiles, paint, or plywood.",
+      "aHi": "जी हाँ! आप मटेरियल + लेबर का पूरा पैकेज ले सकते हैं, या यदि आपने टाइल्स, पेंट या प्लाईवुड खरीद लिया है तो सिर्फ हमारे अनुभवी कारीगरों से लेबर रेट पर काम करवा सकते हैं।"
+    },
+    {
+      "qEn": "Which areas around Govindgarh and Rewa do you cover?",
+      "qHi": "गोविंदगढ़ और रीवा के किन-किन क्षेत्रों में आपकी सेवा उपलब्ध है?",
+      "aEn": "We cover Govindgarh, Rewa city, Mukundpur, Bela, Rampur Baghelan, Gurh, and nearby areas across Rewa and Satna districts with free doorstep site measurement.",
+      "aHi": "हमारी टीम गोविंदगढ़, रीवा शहर, मुकुंदपुर, बेला, रामपुर बघेलान, गुढ़ और आसपास के सभी क्षेत्रों में फ्री साइट विज़िट और काम करती है।"
+    },
+    {
+      "qEn": "Is there any warranty on SS Railings, Modular Interiors, and Painting?",
+      "qHi": "क्या स्टील रेलिंग, मॉड्यूलर इंटीरियर और पेंटिंग पर वारंटी मिलती है?",
+      "aEn": "Yes. We use genuine Jindal 304 grade stainless steel (rust-free guarantee), branded Asian Paints/Berger emulsions with manufacturer warranty, and termite-resistant marine plywood for interiors.",
+      "aHi": "जी हाँ, हम असली जिंदल 304 स्टील (जंग-रोधी गारंटी), ब्रांडेड एशियन पेंट्स/बर्जर पेंट और दीमक-रोधी मरीन प्लाईवुड का उपयोग करते हैं।"
+    }
+  ],
+  "units": [
+    {
+      "division": "AKS ENTERPRISES",
+      "brand": "Solvia",
+      "link": "https://aksempires.github.io/Solvia/"
+    },
+    {
+      "division": "AKS TECHNOLOGY",
+      "brand": "Kreon",
+      "link": "https://aksempires.github.io/Kreon/"
+    },
+    {
+      "division": "AKS FINANCIAL SERVICES",
+      "brand": "Artham",
+      "link": "https://aksempires.github.io/Artham/"
+    },
+    {
+      "division": "AKS HOME CONNECT",
+      "brand": "Roomzy",
+      "link": "https://aksempires.github.io/Roomzy/"
+    },
+    {
+      "division": "AKS LIFESTYLE & SERVICES",
+      "brand": "Safar",
+      "link": "https://aksempires.github.io/Safar/"
+    }
+  ],
+  "contact": {
+    "whatsapp": "917804872610",
+    "phoneDisplay": "+91 78048 72610",
+    "location": "Govindgarh, Rewa (M.P.)",
+    "mapUrl": "https://maps.google.com/?q=Govindgarh,Rewa,Madhya+Pradesh",
+    "hoursNoteEn": "Mon – Sun: 10:00 AM – 6:00 PM",
+    "hoursNoteHi": "सोम – रवि: सुबह 10:00 – शाम 6:00",
+    "domainText": "aksempire.com",
+    "domainUrl": "https://aksempire.com",
+    "footerAboutEn": "AKS LIFESTYLE & SERVICES | An AKS EMPIRE Venture. Your trusted one-stop destination in Govindgarh, Rewa (M.P.) for Home Interiors, Floor & Wall Tiles, Railings, and Painting solutions.",
+    "footerAboutHi": "AKS LIFESTYLE & SERVICES | An AKS EMPIRE Venture। गोविंदगढ़, रीवा (म.प्र.) में होम इंटीरियर, टाइल्स, रेलिंग और पेंटिंग के लिए आपका भरोसेमंद केंद्र।",
+    "footerCopyright": "© 2026 HomeCraft — AKS LIFESTYLE & SERVICES | An AKS EMPIRE Venture"
+  }
+}
